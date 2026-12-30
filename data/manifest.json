@@ -1,0 +1,20 @@
+{
+  "source": "https://github.com/openfootball/football.json",
+  "commit": "d2e7f3a19cc33c927bc094a6206e6251475cfa20",
+  "source_url_pattern": "https://raw.githubusercontent.com/openfootball/football.json/d2e7f3a19cc33c927bc094a6206e6251475cfa20/{season}/en.1.json",
+  "license": "CC0-1.0",
+  "sha256": {
+    "2015-16.json": "4d8ab70f5d2c29231320be7404310bc1b0fbc6e6be0284e5ee667f581406fead",
+    "2016-17.json": "9c8cdb27355678ab81aacbbabc34a08d00b399aacc28ef4b733da4954a344f17",
+    "2017-18.json": "b635f2442a94aa91d85f282fc5e8f7f5dc4f0d04e3e30c4472102f5708d7548c",
+    "2018-19.json": "e2224d86f0605a5a1b5b019c845cdecb13aca1d88035686d4159b875250d4730",
+    "2019-20.json": "1c3e80a403e4ed52c8294d45a90679de7ed58ab5f62274dfbe0dec9162d559a9",
+    "2020-21.json": "21ddf26b48469da530c51ccc4857bf1a534bda3aed08766b55185efb142e9a20",
+    "2021-22.json": "fbdfd426fa18fa2f8630b77de87c082734da495ac4668d6d72f29f76b73b9564",
+    "2022-23.json": "8d09f0f9846981626cdfec48903e1f21e7c79aabe6f92535c9e092e8e79b808b",
+    "2023-24.json": "03e13eafbf78dfe00d7e89dd3bf6643986eb6e8fd86c7664aeb8c5bc0bed88d0",
+    "2024-25.json": "c3d18f552d83382cd4b6b21127adbbfe38e7f8618ddc979fb5404f2df07d0a75",
+    "2025-26.json": "d6070bdf731546ccf97767f062e8af4bd26dd309dee69f6092025bf9c78f43c1",
+    "2026-27.json": "bb91f0ab3e8359df163bb9ec98549bfed85e200dd4c32f3bd606b5890d932dd2"
+  }
+}
