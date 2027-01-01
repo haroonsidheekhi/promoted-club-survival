@@ -1,0 +1,1141 @@
+season,club,stayed,match,date,opponent,venue,goals_for,goals_against,result,match_points,points,wins,draws,losses,goals_for_total,goals_against_total,goal_difference
+2016,Burnley,1,1,2016-08-13,Swansea City,H,0,1,L,0,0,0,0,1,0,1,-1
+2016,Burnley,1,2,2016-08-20,Liverpool,H,2,0,W,3,3,1,0,1,2,1,1
+2016,Burnley,1,3,2016-08-27,Chelsea,A,0,3,L,0,3,1,0,2,2,4,-2
+2016,Burnley,1,4,2016-09-10,Hull City,H,1,1,D,1,4,1,1,2,3,5,-2
+2016,Burnley,1,5,2016-09-17,Leicester City,A,0,3,L,0,4,1,1,3,3,8,-5
+2016,Burnley,1,6,2016-09-26,Watford,H,2,0,W,3,7,2,1,3,5,8,-3
+2016,Burnley,1,7,2016-10-02,Arsenal,H,0,1,L,0,7,2,1,4,5,9,-4
+2016,Burnley,1,8,2016-10-16,Southampton,A,1,3,L,0,7,2,1,5,6,12,-6
+2016,Burnley,1,9,2016-10-22,Everton,H,2,1,W,3,10,3,1,5,8,13,-5
+2016,Burnley,1,10,2016-10-29,Manchester United,A,0,0,D,1,11,3,2,5,8,13,-5
+2016,Burnley,1,11,2016-11-05,Crystal Palace,H,3,2,W,3,14,4,2,5,11,15,-4
+2016,Burnley,1,12,2016-11-21,West Bromwich Albion,A,0,4,L,0,14,4,2,6,11,19,-8
+2016,Burnley,1,13,2016-11-26,Manchester City,H,1,2,L,0,14,4,2,7,12,21,-9
+2016,Burnley,1,14,2016-12-03,Stoke City,A,0,2,L,0,14,4,2,8,12,23,-11
+2016,Burnley,1,15,2016-12-10,AFC Bournemouth,H,3,2,W,3,17,5,2,8,15,25,-10
+2016,Burnley,1,16,2016-12-14,West Ham United,A,0,1,L,0,17,5,2,9,15,26,-11
+2016,Burnley,1,17,2016-12-18,Tottenham Hotspur,A,1,2,L,0,17,5,2,10,16,28,-12
+2016,Burnley,1,18,2016-12-26,Middlesbrough,H,1,0,W,3,20,6,2,10,17,28,-11
+2016,Burnley,1,19,2016-12-31,Sunderland,H,4,1,W,3,23,7,2,10,21,29,-8
+2016,Burnley,1,20,2017-01-02,Manchester City,A,1,2,L,0,23,7,2,11,22,31,-9
+2016,Burnley,1,21,2017-01-14,Southampton,H,1,0,W,3,26,8,2,11,23,31,-8
+2016,Burnley,1,22,2017-01-22,Arsenal,A,1,2,L,0,26,8,2,12,24,33,-9
+2016,Burnley,1,23,2017-01-31,Leicester City,H,1,0,W,3,29,9,2,12,25,33,-8
+2016,Burnley,1,24,2017-02-04,Watford,A,1,2,L,0,29,9,2,13,26,35,-9
+2016,Burnley,1,25,2017-02-12,Chelsea,H,1,1,D,1,30,9,3,13,27,36,-9
+2016,Burnley,1,26,2017-02-25,Hull City,A,1,1,D,1,31,9,4,13,28,37,-9
+2016,Burnley,1,27,2017-03-04,Swansea City,A,2,3,L,0,31,9,4,14,30,40,-10
+2016,Burnley,1,28,2017-03-12,Liverpool,A,1,2,L,0,31,9,4,15,31,42,-11
+2016,Burnley,1,29,2017-03-18,Sunderland,A,0,0,D,1,32,9,5,15,31,42,-11
+2016,Burnley,1,30,2017-04-01,Tottenham Hotspur,H,0,2,L,0,32,9,5,16,31,44,-13
+2016,Burnley,1,31,2017-04-04,Stoke City,H,1,0,W,3,35,10,5,16,32,44,-12
+2016,Burnley,1,32,2017-04-08,Middlesbrough,A,0,0,D,1,36,10,6,16,32,44,-12
+2016,Burnley,1,33,2017-04-15,Everton,A,1,3,L,0,36,10,6,17,33,47,-14
+2016,Burnley,1,34,2017-04-23,Manchester United,H,0,2,L,0,36,10,6,18,33,49,-16
+2016,Burnley,1,35,2017-04-29,Crystal Palace,A,2,0,W,3,39,11,6,18,35,49,-14
+2016,Burnley,1,36,2017-05-06,West Bromwich Albion,H,2,2,D,1,40,11,7,18,37,51,-14
+2016,Burnley,1,37,2017-05-13,AFC Bournemouth,A,1,2,L,0,40,11,7,19,38,53,-15
+2016,Burnley,1,38,2017-05-21,West Ham United,H,1,2,L,0,40,11,7,20,39,55,-16
+2016,Hull City,0,1,2016-08-13,Leicester City,H,2,1,W,3,3,1,0,0,2,1,1
+2016,Hull City,0,2,2016-08-20,Swansea City,A,2,0,W,3,6,2,0,0,4,1,3
+2016,Hull City,0,3,2016-08-27,Manchester United,H,0,1,L,0,6,2,0,1,4,2,2
+2016,Hull City,0,4,2016-09-10,Burnley,A,1,1,D,1,7,2,1,1,5,3,2
+2016,Hull City,0,5,2016-09-17,Arsenal,H,1,4,L,0,7,2,1,2,6,7,-1
+2016,Hull City,0,6,2016-09-24,Liverpool,A,1,5,L,0,7,2,1,3,7,12,-5
+2016,Hull City,0,7,2016-10-01,Chelsea,H,0,2,L,0,7,2,1,4,7,14,-7
+2016,Hull City,0,8,2016-10-15,AFC Bournemouth,A,1,6,L,0,7,2,1,5,8,20,-12
+2016,Hull City,0,9,2016-10-22,Stoke City,H,0,2,L,0,7,2,1,6,8,22,-14
+2016,Hull City,0,10,2016-10-29,Watford,A,0,1,L,0,7,2,1,7,8,23,-15
+2016,Hull City,0,11,2016-11-06,Southampton,H,2,1,W,3,10,3,1,7,10,24,-14
+2016,Hull City,0,12,2016-11-19,Sunderland,A,0,3,L,0,10,3,1,8,10,27,-17
+2016,Hull City,0,13,2016-11-26,West Bromwich Albion,H,1,1,D,1,11,3,2,8,11,28,-17
+2016,Hull City,0,14,2016-12-05,Middlesbrough,A,0,1,L,0,11,3,2,9,11,29,-18
+2016,Hull City,0,15,2016-12-10,Crystal Palace,H,3,3,D,1,12,3,3,9,14,32,-18
+2016,Hull City,0,16,2016-12-14,Tottenham Hotspur,A,0,3,L,0,12,3,3,10,14,35,-21
+2016,Hull City,0,17,2016-12-17,West Ham United,A,0,1,L,0,12,3,3,11,14,36,-22
+2016,Hull City,0,18,2016-12-26,Manchester City,H,0,3,L,0,12,3,3,12,14,39,-25
+2016,Hull City,0,19,2016-12-30,Everton,H,2,2,D,1,13,3,4,12,16,41,-25
+2016,Hull City,0,20,2017-01-02,West Bromwich Albion,A,1,3,L,0,13,3,4,13,17,44,-27
+2016,Hull City,0,21,2017-01-14,AFC Bournemouth,H,3,1,W,3,16,4,4,13,20,45,-25
+2016,Hull City,0,22,2017-01-22,Chelsea,A,0,2,L,0,16,4,4,14,20,47,-27
+2016,Hull City,0,23,2017-02-01,Manchester United,A,0,0,D,1,17,4,5,14,20,47,-27
+2016,Hull City,0,24,2017-02-04,Liverpool,H,2,0,W,3,20,5,5,14,22,47,-25
+2016,Hull City,0,25,2017-02-11,Arsenal,A,0,2,L,0,20,5,5,15,22,49,-27
+2016,Hull City,0,26,2017-02-25,Burnley,H,1,1,D,1,21,5,6,15,23,50,-27
+2016,Hull City,0,27,2017-03-04,Leicester City,A,1,3,L,0,21,5,6,16,24,53,-29
+2016,Hull City,0,28,2017-03-11,Swansea City,H,2,1,W,3,24,6,6,16,26,54,-28
+2016,Hull City,0,29,2017-03-18,Everton,A,0,4,L,0,24,6,6,17,26,58,-32
+2016,Hull City,0,30,2017-04-01,West Ham United,H,2,1,W,3,27,7,6,17,28,59,-31
+2016,Hull City,0,31,2017-04-05,Middlesbrough,H,4,2,W,3,30,8,6,17,32,61,-29
+2016,Hull City,0,32,2017-04-08,Manchester City,A,1,3,L,0,30,8,6,18,33,64,-31
+2016,Hull City,0,33,2017-04-15,Stoke City,A,1,3,L,0,30,8,6,19,34,67,-33
+2016,Hull City,0,34,2017-04-22,Watford,H,2,0,W,3,33,9,6,19,36,67,-31
+2016,Hull City,0,35,2017-04-29,Southampton,A,0,0,D,1,34,9,7,19,36,67,-31
+2016,Hull City,0,36,2017-05-06,Sunderland,H,0,2,L,0,34,9,7,20,36,69,-33
+2016,Hull City,0,37,2017-05-14,Crystal Palace,A,0,4,L,0,34,9,7,21,36,73,-37
+2016,Hull City,0,38,2017-05-21,Tottenham Hotspur,H,1,7,L,0,34,9,7,22,37,80,-43
+2016,Middlesbrough,0,1,2016-08-13,Stoke City,H,1,1,D,1,1,0,1,0,1,1,0
+2016,Middlesbrough,0,2,2016-08-21,Sunderland,A,2,1,W,3,4,1,1,0,3,2,1
+2016,Middlesbrough,0,3,2016-08-28,West Bromwich Albion,A,0,0,D,1,5,1,2,0,3,2,1
+2016,Middlesbrough,0,4,2016-09-10,Crystal Palace,H,1,2,L,0,5,1,2,1,4,4,0
+2016,Middlesbrough,0,5,2016-09-17,Everton,A,1,3,L,0,5,1,2,2,5,7,-2
+2016,Middlesbrough,0,6,2016-09-24,Tottenham Hotspur,H,1,2,L,0,5,1,2,3,6,9,-3
+2016,Middlesbrough,0,7,2016-10-01,West Ham United,A,1,1,D,1,6,1,3,3,7,10,-3
+2016,Middlesbrough,0,8,2016-10-16,Watford,H,0,1,L,0,6,1,3,4,7,11,-4
+2016,Middlesbrough,0,9,2016-10-22,Arsenal,A,0,0,D,1,7,1,4,4,7,11,-4
+2016,Middlesbrough,0,10,2016-10-29,AFC Bournemouth,H,2,0,W,3,10,2,4,4,9,11,-2
+2016,Middlesbrough,0,11,2016-11-05,Manchester City,A,1,1,D,1,11,2,5,4,10,12,-2
+2016,Middlesbrough,0,12,2016-11-20,Chelsea,H,0,1,L,0,11,2,5,5,10,13,-3
+2016,Middlesbrough,0,13,2016-11-26,Leicester City,A,2,2,D,1,12,2,6,5,12,15,-3
+2016,Middlesbrough,0,14,2016-12-05,Hull City,H,1,0,W,3,15,3,6,5,13,15,-2
+2016,Middlesbrough,0,15,2016-12-11,Southampton,A,0,1,L,0,15,3,6,6,13,16,-3
+2016,Middlesbrough,0,16,2016-12-14,Liverpool,H,0,3,L,0,15,3,6,7,13,19,-6
+2016,Middlesbrough,0,17,2016-12-17,Swansea City,H,3,0,W,3,18,4,6,7,16,19,-3
+2016,Middlesbrough,0,18,2016-12-26,Burnley,A,0,1,L,0,18,4,6,8,16,20,-4
+2016,Middlesbrough,0,19,2016-12-31,Manchester United,A,1,2,L,0,18,4,6,9,17,22,-5
+2016,Middlesbrough,0,20,2017-01-02,Leicester City,H,0,0,D,1,19,4,7,9,17,22,-5
+2016,Middlesbrough,0,21,2017-01-14,Watford,A,0,0,D,1,20,4,8,9,17,22,-5
+2016,Middlesbrough,0,22,2017-01-21,West Ham United,H,1,3,L,0,20,4,8,10,18,25,-7
+2016,Middlesbrough,0,23,2017-01-31,West Bromwich Albion,H,1,1,D,1,21,4,9,10,19,26,-7
+2016,Middlesbrough,0,24,2017-02-04,Tottenham Hotspur,A,0,1,L,0,21,4,9,11,19,27,-8
+2016,Middlesbrough,0,25,2017-02-11,Everton,H,0,0,D,1,22,4,10,11,19,27,-8
+2016,Middlesbrough,0,26,2017-02-25,Crystal Palace,A,0,1,L,0,22,4,10,12,19,28,-9
+2016,Middlesbrough,0,27,2017-03-04,Stoke City,A,0,2,L,0,22,4,10,13,19,30,-11
+2016,Middlesbrough,0,28,2017-03-19,Manchester United,H,1,3,L,0,22,4,10,14,20,33,-13
+2016,Middlesbrough,0,29,2017-04-02,Swansea City,A,0,0,D,1,23,4,11,14,20,33,-13
+2016,Middlesbrough,0,30,2017-04-05,Hull City,A,2,4,L,0,23,4,11,15,22,37,-15
+2016,Middlesbrough,0,31,2017-04-08,Burnley,H,0,0,D,1,24,4,12,15,22,37,-15
+2016,Middlesbrough,0,32,2017-04-17,Arsenal,H,1,2,L,0,24,4,12,16,23,39,-16
+2016,Middlesbrough,0,33,2017-04-22,AFC Bournemouth,A,0,4,L,0,24,4,12,17,23,43,-20
+2016,Middlesbrough,0,34,2017-04-26,Sunderland,H,1,0,W,3,27,5,12,17,24,43,-19
+2016,Middlesbrough,0,35,2017-04-30,Manchester City,H,2,2,D,1,28,5,13,17,26,45,-19
+2016,Middlesbrough,0,36,2017-05-08,Chelsea,A,0,3,L,0,28,5,13,18,26,48,-22
+2016,Middlesbrough,0,37,2017-05-13,Southampton,H,1,2,L,0,28,5,13,19,27,50,-23
+2016,Middlesbrough,0,38,2017-05-21,Liverpool,A,0,3,L,0,28,5,13,20,27,53,-26
+2017,Brighton & Hove Albion,1,1,2017-08-12,Manchester City,H,0,2,L,0,0,0,0,1,0,2,-2
+2017,Brighton & Hove Albion,1,2,2017-08-19,Leicester City,A,0,2,L,0,0,0,0,2,0,4,-4
+2017,Brighton & Hove Albion,1,3,2017-08-26,Watford,A,0,0,D,1,1,0,1,2,0,4,-4
+2017,Brighton & Hove Albion,1,4,2017-09-09,West Bromwich Albion,H,3,1,W,3,4,1,1,2,3,5,-2
+2017,Brighton & Hove Albion,1,5,2017-09-15,AFC Bournemouth,A,1,2,L,0,4,1,1,3,4,7,-3
+2017,Brighton & Hove Albion,1,6,2017-09-24,Newcastle United,H,1,0,W,3,7,2,1,3,5,7,-2
+2017,Brighton & Hove Albion,1,7,2017-10-01,Arsenal,A,0,2,L,0,7,2,1,4,5,9,-4
+2017,Brighton & Hove Albion,1,8,2017-10-15,Everton,H,1,1,D,1,8,2,2,4,6,10,-4
+2017,Brighton & Hove Albion,1,9,2017-10-20,West Ham United,A,3,0,W,3,11,3,2,4,9,10,-1
+2017,Brighton & Hove Albion,1,10,2017-10-29,Southampton,H,1,1,D,1,12,3,3,4,10,11,-1
+2017,Brighton & Hove Albion,1,11,2017-11-04,Swansea City,A,1,0,W,3,15,4,3,4,11,11,0
+2017,Brighton & Hove Albion,1,12,2017-11-20,Stoke City,H,2,2,D,1,16,4,4,4,13,13,0
+2017,Brighton & Hove Albion,1,13,2017-11-25,Manchester United,A,0,1,L,0,16,4,4,5,13,14,-1
+2017,Brighton & Hove Albion,1,14,2017-11-28,Crystal Palace,H,0,0,D,1,17,4,5,5,13,14,-1
+2017,Brighton & Hove Albion,1,15,2017-12-02,Liverpool,H,1,5,L,0,17,4,5,6,14,19,-5
+2017,Brighton & Hove Albion,1,16,2017-12-09,Huddersfield Town,A,0,2,L,0,17,4,5,7,14,21,-7
+2017,Brighton & Hove Albion,1,17,2017-12-13,Tottenham Hotspur,A,0,2,L,0,17,4,5,8,14,23,-9
+2017,Brighton & Hove Albion,1,18,2017-12-16,Burnley,H,0,0,D,1,18,4,6,8,14,23,-9
+2017,Brighton & Hove Albion,1,19,2017-12-23,Watford,H,1,0,W,3,21,5,6,8,15,23,-8
+2017,Brighton & Hove Albion,1,20,2017-12-26,Chelsea,A,0,2,L,0,21,5,6,9,15,25,-10
+2017,Brighton & Hove Albion,1,21,2017-12-30,Newcastle United,A,0,0,D,1,22,5,7,9,15,25,-10
+2017,Brighton & Hove Albion,1,22,2018-01-01,AFC Bournemouth,H,2,2,D,1,23,5,8,9,17,27,-10
+2017,Brighton & Hove Albion,1,23,2018-01-13,West Bromwich Albion,A,0,2,L,0,23,5,8,10,17,29,-12
+2017,Brighton & Hove Albion,1,24,2018-01-20,Chelsea,H,0,4,L,0,23,5,8,11,17,33,-16
+2017,Brighton & Hove Albion,1,25,2018-01-31,Southampton,A,1,1,D,1,24,5,9,11,18,34,-16
+2017,Brighton & Hove Albion,1,26,2018-02-03,West Ham United,H,3,1,W,3,27,6,9,11,21,35,-14
+2017,Brighton & Hove Albion,1,27,2018-02-10,Stoke City,A,1,1,D,1,28,6,10,11,22,36,-14
+2017,Brighton & Hove Albion,1,28,2018-02-24,Swansea City,H,4,1,W,3,31,7,10,11,26,37,-11
+2017,Brighton & Hove Albion,1,29,2018-03-04,Arsenal,H,2,1,W,3,34,8,10,11,28,38,-10
+2017,Brighton & Hove Albion,1,30,2018-03-10,Everton,A,0,2,L,0,34,8,10,12,28,40,-12
+2017,Brighton & Hove Albion,1,31,2018-03-31,Leicester City,H,0,2,L,0,34,8,10,13,28,42,-14
+2017,Brighton & Hove Albion,1,32,2018-04-07,Huddersfield Town,H,1,1,D,1,35,8,11,13,29,43,-14
+2017,Brighton & Hove Albion,1,33,2018-04-14,Crystal Palace,A,2,3,L,0,35,8,11,14,31,46,-15
+2017,Brighton & Hove Albion,1,34,2018-04-17,Tottenham Hotspur,H,1,1,D,1,36,8,12,14,32,47,-15
+2017,Brighton & Hove Albion,1,35,2018-04-28,Burnley,A,0,0,D,1,37,8,13,14,32,47,-15
+2017,Brighton & Hove Albion,1,36,2018-05-04,Manchester United,H,1,0,W,3,40,9,13,14,33,47,-14
+2017,Brighton & Hove Albion,1,37,2018-05-09,Manchester City,A,1,3,L,0,40,9,13,15,34,50,-16
+2017,Brighton & Hove Albion,1,38,2018-05-13,Liverpool,A,0,4,L,0,40,9,13,16,34,54,-20
+2017,Huddersfield Town,1,1,2017-08-12,Crystal Palace,A,3,0,W,3,3,1,0,0,3,0,3
+2017,Huddersfield Town,1,2,2017-08-20,Newcastle United,H,1,0,W,3,6,2,0,0,4,0,4
+2017,Huddersfield Town,1,3,2017-08-26,Southampton,H,0,0,D,1,7,2,1,0,4,0,4
+2017,Huddersfield Town,1,4,2017-09-11,West Ham United,A,0,2,L,0,7,2,1,1,4,2,2
+2017,Huddersfield Town,1,5,2017-09-16,Leicester City,H,1,1,D,1,8,2,2,1,5,3,2
+2017,Huddersfield Town,1,6,2017-09-23,Burnley,A,0,0,D,1,9,2,3,1,5,3,2
+2017,Huddersfield Town,1,7,2017-09-30,Tottenham Hotspur,H,0,4,L,0,9,2,3,2,5,7,-2
+2017,Huddersfield Town,1,8,2017-10-14,Swansea City,A,0,2,L,0,9,2,3,3,5,9,-4
+2017,Huddersfield Town,1,9,2017-10-21,Manchester United,H,2,1,W,3,12,3,3,3,7,10,-3
+2017,Huddersfield Town,1,10,2017-10-28,Liverpool,A,0,3,L,0,12,3,3,4,7,13,-6
+2017,Huddersfield Town,1,11,2017-11-04,West Bromwich Albion,H,1,0,W,3,15,4,3,4,8,13,-5
+2017,Huddersfield Town,1,12,2017-11-18,AFC Bournemouth,A,0,4,L,0,15,4,3,5,8,17,-9
+2017,Huddersfield Town,1,13,2017-11-26,Manchester City,H,1,2,L,0,15,4,3,6,9,19,-10
+2017,Huddersfield Town,1,14,2017-11-29,Arsenal,A,0,5,L,0,15,4,3,7,9,24,-15
+2017,Huddersfield Town,1,15,2017-12-02,Everton,A,0,2,L,0,15,4,3,8,9,26,-17
+2017,Huddersfield Town,1,16,2017-12-09,Brighton & Hove Albion,H,2,0,W,3,18,5,3,8,11,26,-15
+2017,Huddersfield Town,1,17,2017-12-12,Chelsea,H,1,3,L,0,18,5,3,9,12,29,-17
+2017,Huddersfield Town,1,18,2017-12-16,Watford,A,4,1,W,3,21,6,3,9,16,30,-14
+2017,Huddersfield Town,1,19,2017-12-23,Southampton,A,1,1,D,1,22,6,4,9,17,31,-14
+2017,Huddersfield Town,1,20,2017-12-26,Stoke City,H,1,1,D,1,23,6,5,9,18,32,-14
+2017,Huddersfield Town,1,21,2017-12-30,Burnley,H,0,0,D,1,24,6,6,9,18,32,-14
+2017,Huddersfield Town,1,22,2018-01-01,Leicester City,A,0,3,L,0,24,6,6,10,18,35,-17
+2017,Huddersfield Town,1,23,2018-01-13,West Ham United,H,1,4,L,0,24,6,6,11,19,39,-20
+2017,Huddersfield Town,1,24,2018-01-20,Stoke City,A,0,2,L,0,24,6,6,12,19,41,-22
+2017,Huddersfield Town,1,25,2018-01-30,Liverpool,H,0,3,L,0,24,6,6,13,19,44,-25
+2017,Huddersfield Town,1,26,2018-02-03,Manchester United,A,0,2,L,0,24,6,6,14,19,46,-27
+2017,Huddersfield Town,1,27,2018-02-11,AFC Bournemouth,H,4,1,W,3,27,7,6,14,23,47,-24
+2017,Huddersfield Town,1,28,2018-02-24,West Bromwich Albion,A,2,1,W,3,30,8,6,14,25,48,-23
+2017,Huddersfield Town,1,29,2018-03-03,Tottenham Hotspur,A,0,2,L,0,30,8,6,15,25,50,-25
+2017,Huddersfield Town,1,30,2018-03-10,Swansea City,H,0,0,D,1,31,8,7,15,25,50,-25
+2017,Huddersfield Town,1,31,2018-03-17,Crystal Palace,H,0,2,L,0,31,8,7,16,25,52,-27
+2017,Huddersfield Town,1,32,2018-03-31,Newcastle United,A,0,1,L,0,31,8,7,17,25,53,-28
+2017,Huddersfield Town,1,33,2018-04-07,Brighton & Hove Albion,A,1,1,D,1,32,8,8,17,26,54,-28
+2017,Huddersfield Town,1,34,2018-04-14,Watford,H,1,0,W,3,35,9,8,17,27,54,-27
+2017,Huddersfield Town,1,35,2018-04-28,Everton,H,0,2,L,0,35,9,8,18,27,56,-29
+2017,Huddersfield Town,1,36,2018-05-06,Manchester City,A,0,0,D,1,36,9,9,18,27,56,-29
+2017,Huddersfield Town,1,37,2018-05-09,Chelsea,A,1,1,D,1,37,9,10,18,28,57,-29
+2017,Huddersfield Town,1,38,2018-05-13,Arsenal,H,0,1,L,0,37,9,10,19,28,58,-30
+2017,Newcastle United,1,1,2017-08-13,Tottenham Hotspur,H,0,2,L,0,0,0,0,1,0,2,-2
+2017,Newcastle United,1,2,2017-08-20,Huddersfield Town,A,0,1,L,0,0,0,0,2,0,3,-3
+2017,Newcastle United,1,3,2017-08-26,West Ham United,H,3,0,W,3,3,1,0,2,3,3,0
+2017,Newcastle United,1,4,2017-09-10,Swansea City,A,1,0,W,3,6,2,0,2,4,3,1
+2017,Newcastle United,1,5,2017-09-16,Stoke City,H,2,1,W,3,9,3,0,2,6,4,2
+2017,Newcastle United,1,6,2017-09-24,Brighton & Hove Albion,A,0,1,L,0,9,3,0,3,6,5,1
+2017,Newcastle United,1,7,2017-10-01,Liverpool,H,1,1,D,1,10,3,1,3,7,6,1
+2017,Newcastle United,1,8,2017-10-15,Southampton,A,2,2,D,1,11,3,2,3,9,8,1
+2017,Newcastle United,1,9,2017-10-21,Crystal Palace,H,1,0,W,3,14,4,2,3,10,8,2
+2017,Newcastle United,1,10,2017-10-30,Burnley,A,0,1,L,0,14,4,2,4,10,9,1
+2017,Newcastle United,1,11,2017-11-04,AFC Bournemouth,H,0,1,L,0,14,4,2,5,10,10,0
+2017,Newcastle United,1,12,2017-11-18,Manchester United,A,1,4,L,0,14,4,2,6,11,14,-3
+2017,Newcastle United,1,13,2017-11-25,Watford,H,0,3,L,0,14,4,2,7,11,17,-6
+2017,Newcastle United,1,14,2017-11-28,West Bromwich Albion,A,2,2,D,1,15,4,3,7,13,19,-6
+2017,Newcastle United,1,15,2017-12-02,Chelsea,A,1,3,L,0,15,4,3,8,14,22,-8
+2017,Newcastle United,1,16,2017-12-09,Leicester City,H,2,3,L,0,15,4,3,9,16,25,-9
+2017,Newcastle United,1,17,2017-12-13,Everton,H,0,1,L,0,15,4,3,10,16,26,-10
+2017,Newcastle United,1,18,2017-12-16,Arsenal,A,0,1,L,0,15,4,3,11,16,27,-11
+2017,Newcastle United,1,19,2017-12-23,West Ham United,A,3,2,W,3,18,5,3,11,19,29,-10
+2017,Newcastle United,1,20,2017-12-27,Manchester City,H,0,1,L,0,18,5,3,12,19,30,-11
+2017,Newcastle United,1,21,2017-12-30,Brighton & Hove Albion,H,0,0,D,1,19,5,4,12,19,30,-11
+2017,Newcastle United,1,22,2018-01-01,Stoke City,A,1,0,W,3,22,6,4,12,20,30,-10
+2017,Newcastle United,1,23,2018-01-13,Swansea City,H,1,1,D,1,23,6,5,12,21,31,-10
+2017,Newcastle United,1,24,2018-01-20,Manchester City,A,1,3,L,0,23,6,5,13,22,34,-12
+2017,Newcastle United,1,25,2018-01-31,Burnley,H,1,1,D,1,24,6,6,13,23,35,-12
+2017,Newcastle United,1,26,2018-02-04,Crystal Palace,A,1,1,D,1,25,6,7,13,24,36,-12
+2017,Newcastle United,1,27,2018-02-11,Manchester United,H,1,0,W,3,28,7,7,13,25,36,-11
+2017,Newcastle United,1,28,2018-02-24,AFC Bournemouth,A,2,2,D,1,29,7,8,13,27,38,-11
+2017,Newcastle United,1,29,2018-03-03,Liverpool,A,0,2,L,0,29,7,8,14,27,40,-13
+2017,Newcastle United,1,30,2018-03-10,Southampton,H,3,0,W,3,32,8,8,14,30,40,-10
+2017,Newcastle United,1,31,2018-03-31,Huddersfield Town,H,1,0,W,3,35,9,8,14,31,40,-9
+2017,Newcastle United,1,32,2018-04-07,Leicester City,A,2,1,W,3,38,10,8,14,33,41,-8
+2017,Newcastle United,1,33,2018-04-15,Arsenal,H,2,1,W,3,41,11,8,14,35,42,-7
+2017,Newcastle United,1,34,2018-04-23,Everton,A,0,1,L,0,41,11,8,15,35,43,-8
+2017,Newcastle United,1,35,2018-04-28,West Bromwich Albion,H,0,1,L,0,41,11,8,16,35,44,-9
+2017,Newcastle United,1,36,2018-05-05,Watford,A,1,2,L,0,41,11,8,17,36,46,-10
+2017,Newcastle United,1,37,2018-05-09,Tottenham Hotspur,A,0,1,L,0,41,11,8,18,36,47,-11
+2017,Newcastle United,1,38,2018-05-13,Chelsea,H,3,0,W,3,44,12,8,18,39,47,-8
+2018,Cardiff City,0,1,2018-08-11,AFC Bournemouth,A,0,2,L,0,0,0,0,1,0,2,-2
+2018,Cardiff City,0,2,2018-08-18,Newcastle United,H,0,0,D,1,1,0,1,1,0,2,-2
+2018,Cardiff City,0,3,2018-08-25,Huddersfield Town,A,0,0,D,1,2,0,2,1,0,2,-2
+2018,Cardiff City,0,4,2018-09-02,Arsenal,H,2,3,L,0,2,0,2,2,2,5,-3
+2018,Cardiff City,0,5,2018-09-15,Chelsea,A,1,4,L,0,2,0,2,3,3,9,-6
+2018,Cardiff City,0,6,2018-09-22,Manchester City,H,0,5,L,0,2,0,2,4,3,14,-11
+2018,Cardiff City,0,7,2018-09-30,Burnley,H,1,2,L,0,2,0,2,5,4,16,-12
+2018,Cardiff City,0,8,2018-10-06,Tottenham Hotspur,A,0,1,L,0,2,0,2,6,4,17,-13
+2018,Cardiff City,0,9,2018-10-20,Fulham,H,4,2,W,3,5,1,2,6,8,19,-11
+2018,Cardiff City,0,10,2018-10-27,Liverpool,A,1,4,L,0,5,1,2,7,9,23,-14
+2018,Cardiff City,0,11,2018-11-03,Leicester City,H,0,1,L,0,5,1,2,8,9,24,-15
+2018,Cardiff City,0,12,2018-11-10,Brighton & Hove Albion,H,2,1,W,3,8,2,2,8,11,25,-14
+2018,Cardiff City,0,13,2018-11-24,Everton,A,0,1,L,0,8,2,2,9,11,26,-15
+2018,Cardiff City,0,14,2018-11-30,Wolverhampton Wanderers,H,2,1,W,3,11,3,2,9,13,27,-14
+2018,Cardiff City,0,15,2018-12-04,West Ham United,A,1,3,L,0,11,3,2,10,14,30,-16
+2018,Cardiff City,0,16,2018-12-08,Southampton,H,1,0,W,3,14,4,2,10,15,30,-15
+2018,Cardiff City,0,17,2018-12-15,Watford,A,2,3,L,0,14,4,2,11,17,33,-16
+2018,Cardiff City,0,18,2018-12-22,Manchester United,H,1,5,L,0,14,4,2,12,18,38,-20
+2018,Cardiff City,0,19,2018-12-26,Crystal Palace,A,0,0,D,1,15,4,3,12,18,38,-20
+2018,Cardiff City,0,20,2018-12-29,Leicester City,A,1,0,W,3,18,5,3,12,19,38,-19
+2018,Cardiff City,0,21,2019-01-01,Tottenham Hotspur,H,0,3,L,0,18,5,3,13,19,41,-22
+2018,Cardiff City,0,22,2019-01-12,Huddersfield Town,H,0,0,D,1,19,5,4,13,19,41,-22
+2018,Cardiff City,0,23,2019-01-19,Newcastle United,A,0,3,L,0,19,5,4,14,19,44,-25
+2018,Cardiff City,0,24,2019-01-29,Arsenal,A,1,2,L,0,19,5,4,15,20,46,-26
+2018,Cardiff City,0,25,2019-02-02,AFC Bournemouth,H,2,0,W,3,22,6,4,15,22,46,-24
+2018,Cardiff City,0,26,2019-02-09,Southampton,A,2,1,W,3,25,7,4,15,24,47,-23
+2018,Cardiff City,0,27,2019-02-22,Watford,H,1,5,L,0,25,7,4,16,25,52,-27
+2018,Cardiff City,0,28,2019-02-26,Everton,H,0,3,L,0,25,7,4,17,25,55,-30
+2018,Cardiff City,0,29,2019-03-02,Wolverhampton Wanderers,A,0,2,L,0,25,7,4,18,25,57,-32
+2018,Cardiff City,0,30,2019-03-09,West Ham United,H,2,0,W,3,28,8,4,18,27,57,-30
+2018,Cardiff City,0,31,2019-03-31,Chelsea,H,1,2,L,0,28,8,4,19,28,59,-31
+2018,Cardiff City,0,32,2019-04-03,Manchester City,A,0,2,L,0,28,8,4,20,28,61,-33
+2018,Cardiff City,0,33,2019-04-13,Burnley,A,0,2,L,0,28,8,4,21,28,63,-35
+2018,Cardiff City,0,34,2019-04-16,Brighton & Hove Albion,A,2,0,W,3,31,9,4,21,30,63,-33
+2018,Cardiff City,0,35,2019-04-21,Liverpool,H,0,2,L,0,31,9,4,22,30,65,-35
+2018,Cardiff City,0,36,2019-04-27,Fulham,A,0,1,L,0,31,9,4,23,30,66,-36
+2018,Cardiff City,0,37,2019-05-04,Crystal Palace,H,2,3,L,0,31,9,4,24,32,69,-37
+2018,Cardiff City,0,38,2019-05-12,Manchester United,A,2,0,W,3,34,10,4,24,34,69,-35
+2018,Fulham,0,1,2018-08-11,Crystal Palace,H,0,2,L,0,0,0,0,1,0,2,-2
+2018,Fulham,0,2,2018-08-18,Tottenham Hotspur,A,1,3,L,0,0,0,0,2,1,5,-4
+2018,Fulham,0,3,2018-08-26,Burnley,H,4,2,W,3,3,1,0,2,5,7,-2
+2018,Fulham,0,4,2018-09-01,Brighton & Hove Albion,A,2,2,D,1,4,1,1,2,7,9,-2
+2018,Fulham,0,5,2018-09-15,Manchester City,A,0,3,L,0,4,1,1,3,7,12,-5
+2018,Fulham,0,6,2018-09-22,Watford,H,1,1,D,1,5,1,2,3,8,13,-5
+2018,Fulham,0,7,2018-09-29,Everton,A,0,3,L,0,5,1,2,4,8,16,-8
+2018,Fulham,0,8,2018-10-07,Arsenal,H,1,5,L,0,5,1,2,5,9,21,-12
+2018,Fulham,0,9,2018-10-20,Cardiff City,A,2,4,L,0,5,1,2,6,11,25,-14
+2018,Fulham,0,10,2018-10-27,AFC Bournemouth,H,0,3,L,0,5,1,2,7,11,28,-17
+2018,Fulham,0,11,2018-11-05,Huddersfield Town,A,0,1,L,0,5,1,2,8,11,29,-18
+2018,Fulham,0,12,2018-11-11,Liverpool,A,0,2,L,0,5,1,2,9,11,31,-20
+2018,Fulham,0,13,2018-11-24,Southampton,H,3,2,W,3,8,2,2,9,14,33,-19
+2018,Fulham,0,14,2018-12-02,Chelsea,A,0,2,L,0,8,2,2,10,14,35,-21
+2018,Fulham,0,15,2018-12-05,Leicester City,H,1,1,D,1,9,2,3,10,15,36,-21
+2018,Fulham,0,16,2018-12-08,Manchester United,A,1,4,L,0,9,2,3,11,16,40,-24
+2018,Fulham,0,17,2018-12-15,West Ham United,H,0,2,L,0,9,2,3,12,16,42,-26
+2018,Fulham,0,18,2018-12-22,Newcastle United,A,0,0,D,1,10,2,4,12,16,42,-26
+2018,Fulham,0,19,2018-12-26,Wolverhampton Wanderers,H,1,1,D,1,11,2,5,12,17,43,-26
+2018,Fulham,0,20,2018-12-29,Huddersfield Town,H,1,0,W,3,14,3,5,12,18,43,-25
+2018,Fulham,0,21,2019-01-01,Arsenal,A,1,4,L,0,14,3,5,13,19,47,-28
+2018,Fulham,0,22,2019-01-12,Burnley,A,1,2,L,0,14,3,5,14,20,49,-29
+2018,Fulham,0,23,2019-01-20,Tottenham Hotspur,H,1,2,L,0,14,3,5,15,21,51,-30
+2018,Fulham,0,24,2019-01-29,Brighton & Hove Albion,H,4,2,W,3,17,4,5,15,25,53,-28
+2018,Fulham,0,25,2019-02-02,Crystal Palace,A,0,2,L,0,17,4,5,16,25,55,-30
+2018,Fulham,0,26,2019-02-09,Manchester United,H,0,3,L,0,17,4,5,17,25,58,-33
+2018,Fulham,0,27,2019-02-22,West Ham United,A,1,3,L,0,17,4,5,18,26,61,-35
+2018,Fulham,0,28,2019-02-27,Southampton,A,0,2,L,0,17,4,5,19,26,63,-37
+2018,Fulham,0,29,2019-03-03,Chelsea,H,1,2,L,0,17,4,5,20,27,65,-38
+2018,Fulham,0,30,2019-03-09,Leicester City,A,1,3,L,0,17,4,5,21,28,68,-40
+2018,Fulham,0,31,2019-03-17,Liverpool,H,1,2,L,0,17,4,5,22,29,70,-41
+2018,Fulham,0,32,2019-03-30,Manchester City,H,0,2,L,0,17,4,5,23,29,72,-43
+2018,Fulham,0,33,2019-04-02,Watford,A,1,4,L,0,17,4,5,24,30,76,-46
+2018,Fulham,0,34,2019-04-13,Everton,H,2,0,W,3,20,5,5,24,32,76,-44
+2018,Fulham,0,35,2019-04-20,AFC Bournemouth,A,1,0,W,3,23,6,5,24,33,76,-43
+2018,Fulham,0,36,2019-04-27,Cardiff City,H,1,0,W,3,26,7,5,24,34,76,-42
+2018,Fulham,0,37,2019-05-04,Wolverhampton Wanderers,A,0,1,L,0,26,7,5,25,34,77,-43
+2018,Fulham,0,38,2019-05-12,Newcastle United,H,0,4,L,0,26,7,5,26,34,81,-47
+2018,Wolverhampton Wanderers,1,1,2018-08-11,Everton,H,2,2,D,1,1,0,1,0,2,2,0
+2018,Wolverhampton Wanderers,1,2,2018-08-18,Leicester City,A,0,2,L,0,1,0,1,1,2,4,-2
+2018,Wolverhampton Wanderers,1,3,2018-08-25,Manchester City,H,1,1,D,1,2,0,2,1,3,5,-2
+2018,Wolverhampton Wanderers,1,4,2018-09-01,West Ham United,A,1,0,W,3,5,1,2,1,4,5,-1
+2018,Wolverhampton Wanderers,1,5,2018-09-16,Burnley,H,1,0,W,3,8,2,2,1,5,5,0
+2018,Wolverhampton Wanderers,1,6,2018-09-22,Manchester United,A,1,1,D,1,9,2,3,1,6,6,0
+2018,Wolverhampton Wanderers,1,7,2018-09-29,Southampton,H,2,0,W,3,12,3,3,1,8,6,2
+2018,Wolverhampton Wanderers,1,8,2018-10-06,Crystal Palace,A,1,0,W,3,15,4,3,1,9,6,3
+2018,Wolverhampton Wanderers,1,9,2018-10-20,Watford,H,0,2,L,0,15,4,3,2,9,8,1
+2018,Wolverhampton Wanderers,1,10,2018-10-27,Brighton & Hove Albion,A,0,1,L,0,15,4,3,3,9,9,0
+2018,Wolverhampton Wanderers,1,11,2018-11-03,Tottenham Hotspur,H,2,3,L,0,15,4,3,4,11,12,-1
+2018,Wolverhampton Wanderers,1,12,2018-11-11,Arsenal,A,1,1,D,1,16,4,4,4,12,13,-1
+2018,Wolverhampton Wanderers,1,13,2018-11-25,Huddersfield Town,H,0,2,L,0,16,4,4,5,12,15,-3
+2018,Wolverhampton Wanderers,1,14,2018-11-30,Cardiff City,A,1,2,L,0,16,4,4,6,13,17,-4
+2018,Wolverhampton Wanderers,1,15,2018-12-05,Chelsea,H,2,1,W,3,19,5,4,6,15,18,-3
+2018,Wolverhampton Wanderers,1,16,2018-12-09,Newcastle United,A,2,1,W,3,22,6,4,6,17,19,-2
+2018,Wolverhampton Wanderers,1,17,2018-12-15,AFC Bournemouth,H,2,0,W,3,25,7,4,6,19,19,0
+2018,Wolverhampton Wanderers,1,18,2018-12-21,Liverpool,H,0,2,L,0,25,7,4,7,19,21,-2
+2018,Wolverhampton Wanderers,1,19,2018-12-26,Fulham,A,1,1,D,1,26,7,5,7,20,22,-2
+2018,Wolverhampton Wanderers,1,20,2018-12-29,Tottenham Hotspur,A,3,1,W,3,29,8,5,7,23,23,0
+2018,Wolverhampton Wanderers,1,21,2019-01-02,Crystal Palace,H,0,2,L,0,29,8,5,8,23,25,-2
+2018,Wolverhampton Wanderers,1,22,2019-01-14,Manchester City,A,0,3,L,0,29,8,5,9,23,28,-5
+2018,Wolverhampton Wanderers,1,23,2019-01-19,Leicester City,H,4,3,W,3,32,9,5,9,27,31,-4
+2018,Wolverhampton Wanderers,1,24,2019-01-29,West Ham United,H,3,0,W,3,35,10,5,9,30,31,-1
+2018,Wolverhampton Wanderers,1,25,2019-02-02,Everton,A,3,1,W,3,38,11,5,9,33,32,1
+2018,Wolverhampton Wanderers,1,26,2019-02-11,Newcastle United,H,1,1,D,1,39,11,6,9,34,33,1
+2018,Wolverhampton Wanderers,1,27,2019-02-23,AFC Bournemouth,A,1,1,D,1,40,11,7,9,35,34,1
+2018,Wolverhampton Wanderers,1,28,2019-02-26,Huddersfield Town,A,0,1,L,0,40,11,7,10,35,35,0
+2018,Wolverhampton Wanderers,1,29,2019-03-02,Cardiff City,H,2,0,W,3,43,12,7,10,37,35,2
+2018,Wolverhampton Wanderers,1,30,2019-03-10,Chelsea,A,1,1,D,1,44,12,8,10,38,36,2
+2018,Wolverhampton Wanderers,1,31,2019-03-30,Burnley,A,0,2,L,0,44,12,8,11,38,38,0
+2018,Wolverhampton Wanderers,1,32,2019-04-02,Manchester United,H,2,1,W,3,47,13,8,11,40,39,1
+2018,Wolverhampton Wanderers,1,33,2019-04-13,Southampton,A,1,3,L,0,47,13,8,12,41,42,-1
+2018,Wolverhampton Wanderers,1,34,2019-04-20,Brighton & Hove Albion,H,0,0,D,1,48,13,9,12,41,42,-1
+2018,Wolverhampton Wanderers,1,35,2019-04-24,Arsenal,H,3,1,W,3,51,14,9,12,44,43,1
+2018,Wolverhampton Wanderers,1,36,2019-04-27,Watford,A,2,1,W,3,54,15,9,12,46,44,2
+2018,Wolverhampton Wanderers,1,37,2019-05-04,Fulham,H,1,0,W,3,57,16,9,12,47,44,3
+2018,Wolverhampton Wanderers,1,38,2019-05-12,Liverpool,A,0,2,L,0,57,16,9,13,47,46,1
+2019,Aston Villa,1,1,2019-08-10,Tottenham Hotspur,A,1,3,L,0,0,0,0,1,1,3,-2
+2019,Aston Villa,1,2,2019-08-17,AFC Bournemouth,H,1,2,L,0,0,0,0,2,2,5,-3
+2019,Aston Villa,1,3,2019-08-23,Everton,H,2,0,W,3,3,1,0,2,4,5,-1
+2019,Aston Villa,1,4,2019-08-31,Crystal Palace,A,0,1,L,0,3,1,0,3,4,6,-2
+2019,Aston Villa,1,5,2019-09-16,West Ham United,H,0,0,D,1,4,1,1,3,4,6,-2
+2019,Aston Villa,1,6,2019-09-22,Arsenal,A,2,3,L,0,4,1,1,4,6,9,-3
+2019,Aston Villa,1,7,2019-09-28,Burnley,H,2,2,D,1,5,1,2,4,8,11,-3
+2019,Aston Villa,1,8,2019-10-05,Norwich City,A,5,1,W,3,8,2,2,4,13,12,1
+2019,Aston Villa,1,9,2019-10-19,Brighton & Hove Albion,H,2,1,W,3,11,3,2,4,15,13,2
+2019,Aston Villa,1,10,2019-10-26,Manchester City,A,0,3,L,0,11,3,2,5,15,16,-1
+2019,Aston Villa,1,11,2019-11-02,Liverpool,H,1,2,L,0,11,3,2,6,16,18,-2
+2019,Aston Villa,1,12,2019-11-10,Wolverhampton Wanderers,A,1,2,L,0,11,3,2,7,17,20,-3
+2019,Aston Villa,1,13,2019-11-25,Newcastle United,H,2,0,W,3,14,4,2,7,19,20,-1
+2019,Aston Villa,1,14,2019-12-01,Manchester United,A,2,2,D,1,15,4,3,7,21,22,-1
+2019,Aston Villa,1,15,2019-12-04,Chelsea,A,1,2,L,0,15,4,3,8,22,24,-2
+2019,Aston Villa,1,16,2019-12-08,Leicester City,H,1,4,L,0,15,4,3,9,23,28,-5
+2019,Aston Villa,1,17,2019-12-14,Sheffield United,A,0,2,L,0,15,4,3,10,23,30,-7
+2019,Aston Villa,1,18,2019-12-21,Southampton,H,1,3,L,0,15,4,3,11,24,33,-9
+2019,Aston Villa,1,19,2019-12-26,Norwich City,H,1,0,W,3,18,5,3,11,25,33,-8
+2019,Aston Villa,1,20,2019-12-28,Watford,A,0,3,L,0,18,5,3,12,25,36,-11
+2019,Aston Villa,1,21,2020-01-01,Burnley,A,2,1,W,3,21,6,3,12,27,37,-10
+2019,Aston Villa,1,22,2020-01-12,Manchester City,H,1,6,L,0,21,6,3,13,28,43,-15
+2019,Aston Villa,1,23,2020-01-18,Brighton & Hove Albion,A,1,1,D,1,22,6,4,13,29,44,-15
+2019,Aston Villa,1,24,2020-01-21,Watford,H,2,1,W,3,25,7,4,13,31,45,-14
+2019,Aston Villa,1,25,2020-02-01,AFC Bournemouth,A,1,2,L,0,25,7,4,14,32,47,-15
+2019,Aston Villa,1,26,2020-02-16,Tottenham Hotspur,H,2,3,L,0,25,7,4,15,34,50,-16
+2019,Aston Villa,1,27,2020-02-22,Southampton,A,0,2,L,0,25,7,4,16,34,52,-18
+2019,Aston Villa,1,28,2020-03-09,Leicester City,A,0,4,L,0,25,7,4,17,34,56,-22
+2019,Aston Villa,1,29,2020-06-17,Sheffield United,H,0,0,D,1,26,7,5,17,34,56,-22
+2019,Aston Villa,1,30,2020-06-21,Chelsea,H,1,2,L,0,26,7,5,18,35,58,-23
+2019,Aston Villa,1,31,2020-06-24,Newcastle United,A,1,1,D,1,27,7,6,18,36,59,-23
+2019,Aston Villa,1,32,2020-06-27,Wolverhampton Wanderers,H,0,1,L,0,27,7,6,19,36,60,-24
+2019,Aston Villa,1,33,2020-07-05,Liverpool,A,0,2,L,0,27,7,6,20,36,62,-26
+2019,Aston Villa,1,34,2020-07-09,Manchester United,H,0,3,L,0,27,7,6,21,36,65,-29
+2019,Aston Villa,1,35,2020-07-12,Crystal Palace,H,2,0,W,3,30,8,6,21,38,65,-27
+2019,Aston Villa,1,36,2020-07-16,Everton,A,1,1,D,1,31,8,7,21,39,66,-27
+2019,Aston Villa,1,37,2020-07-21,Arsenal,H,1,0,W,3,34,9,7,21,40,66,-26
+2019,Aston Villa,1,38,2020-07-26,West Ham United,A,1,1,D,1,35,9,8,21,41,67,-26
+2019,Norwich City,0,1,2019-08-09,Liverpool,A,1,4,L,0,0,0,0,1,1,4,-3
+2019,Norwich City,0,2,2019-08-17,Newcastle United,H,3,1,W,3,3,1,0,1,4,5,-1
+2019,Norwich City,0,3,2019-08-24,Chelsea,H,2,3,L,0,3,1,0,2,6,8,-2
+2019,Norwich City,0,4,2019-08-31,West Ham United,A,0,2,L,0,3,1,0,3,6,10,-4
+2019,Norwich City,0,5,2019-09-14,Manchester City,H,3,2,W,3,6,2,0,3,9,12,-3
+2019,Norwich City,0,6,2019-09-21,Burnley,A,0,2,L,0,6,2,0,4,9,14,-5
+2019,Norwich City,0,7,2019-09-28,Crystal Palace,A,0,2,L,0,6,2,0,5,9,16,-7
+2019,Norwich City,0,8,2019-10-05,Aston Villa,H,1,5,L,0,6,2,0,6,10,21,-11
+2019,Norwich City,0,9,2019-10-19,AFC Bournemouth,A,0,0,D,1,7,2,1,6,10,21,-11
+2019,Norwich City,0,10,2019-10-27,Manchester United,H,1,3,L,0,7,2,1,7,11,24,-13
+2019,Norwich City,0,11,2019-11-02,Brighton & Hove Albion,A,0,2,L,0,7,2,1,8,11,26,-15
+2019,Norwich City,0,12,2019-11-08,Watford,H,0,2,L,0,7,2,1,9,11,28,-17
+2019,Norwich City,0,13,2019-11-23,Everton,A,2,0,W,3,10,3,1,9,13,28,-15
+2019,Norwich City,0,14,2019-12-01,Arsenal,H,2,2,D,1,11,3,2,9,15,30,-15
+2019,Norwich City,0,15,2019-12-04,Southampton,A,1,2,L,0,11,3,2,10,16,32,-16
+2019,Norwich City,0,16,2019-12-08,Sheffield United,H,1,2,L,0,11,3,2,11,17,34,-17
+2019,Norwich City,0,17,2019-12-14,Leicester City,A,1,1,D,1,12,3,3,11,18,35,-17
+2019,Norwich City,0,18,2019-12-21,Wolverhampton Wanderers,H,1,2,L,0,12,3,3,12,19,37,-18
+2019,Norwich City,0,19,2019-12-26,Aston Villa,A,0,1,L,0,12,3,3,13,19,38,-19
+2019,Norwich City,0,20,2019-12-28,Tottenham Hotspur,H,2,2,D,1,13,3,4,13,21,40,-19
+2019,Norwich City,0,21,2020-01-01,Crystal Palace,H,1,1,D,1,14,3,5,13,22,41,-19
+2019,Norwich City,0,22,2020-01-11,Manchester United,A,0,4,L,0,14,3,5,14,22,45,-23
+2019,Norwich City,0,23,2020-01-18,AFC Bournemouth,H,1,0,W,3,17,4,5,14,23,45,-22
+2019,Norwich City,0,24,2020-01-22,Tottenham Hotspur,A,1,2,L,0,17,4,5,15,24,47,-23
+2019,Norwich City,0,25,2020-02-01,Newcastle United,A,0,0,D,1,18,4,6,15,24,47,-23
+2019,Norwich City,0,26,2020-02-15,Liverpool,H,0,1,L,0,18,4,6,16,24,48,-24
+2019,Norwich City,0,27,2020-02-23,Wolverhampton Wanderers,A,0,3,L,0,18,4,6,17,24,51,-27
+2019,Norwich City,0,28,2020-02-28,Leicester City,H,1,0,W,3,21,5,6,17,25,51,-26
+2019,Norwich City,0,29,2020-03-07,Sheffield United,A,0,1,L,0,21,5,6,18,25,52,-27
+2019,Norwich City,0,30,2020-06-19,Southampton,H,0,3,L,0,21,5,6,19,25,55,-30
+2019,Norwich City,0,31,2020-06-24,Everton,H,0,1,L,0,21,5,6,20,25,56,-31
+2019,Norwich City,0,32,2020-07-01,Arsenal,A,0,4,L,0,21,5,6,21,25,60,-35
+2019,Norwich City,0,33,2020-07-04,Brighton & Hove Albion,H,0,1,L,0,21,5,6,22,25,61,-36
+2019,Norwich City,0,34,2020-07-07,Watford,A,1,2,L,0,21,5,6,23,26,63,-37
+2019,Norwich City,0,35,2020-07-11,West Ham United,H,0,4,L,0,21,5,6,24,26,67,-41
+2019,Norwich City,0,36,2020-07-14,Chelsea,A,0,1,L,0,21,5,6,25,26,68,-42
+2019,Norwich City,0,37,2020-07-18,Burnley,H,0,2,L,0,21,5,6,26,26,70,-44
+2019,Norwich City,0,38,2020-07-26,Manchester City,A,0,5,L,0,21,5,6,27,26,75,-49
+2019,Sheffield United,1,1,2019-08-10,AFC Bournemouth,A,1,1,D,1,1,0,1,0,1,1,0
+2019,Sheffield United,1,2,2019-08-18,Crystal Palace,H,1,0,W,3,4,1,1,0,2,1,1
+2019,Sheffield United,1,3,2019-08-24,Leicester City,H,1,2,L,0,4,1,1,1,3,3,0
+2019,Sheffield United,1,4,2019-08-31,Chelsea,A,2,2,D,1,5,1,2,1,5,5,0
+2019,Sheffield United,1,5,2019-09-14,Southampton,H,0,1,L,0,5,1,2,2,5,6,-1
+2019,Sheffield United,1,6,2019-09-21,Everton,A,2,0,W,3,8,2,2,2,7,6,1
+2019,Sheffield United,1,7,2019-09-28,Liverpool,H,0,1,L,0,8,2,2,3,7,7,0
+2019,Sheffield United,1,8,2019-10-05,Watford,A,0,0,D,1,9,2,3,3,7,7,0
+2019,Sheffield United,1,9,2019-10-21,Arsenal,H,1,0,W,3,12,3,3,3,8,7,1
+2019,Sheffield United,1,10,2019-10-26,West Ham United,A,1,1,D,1,13,3,4,3,9,8,1
+2019,Sheffield United,1,11,2019-11-02,Burnley,H,3,0,W,3,16,4,4,3,12,8,4
+2019,Sheffield United,1,12,2019-11-09,Tottenham Hotspur,A,1,1,D,1,17,4,5,3,13,9,4
+2019,Sheffield United,1,13,2019-11-24,Manchester United,H,3,3,D,1,18,4,6,3,16,12,4
+2019,Sheffield United,1,14,2019-12-01,Wolverhampton Wanderers,A,1,1,D,1,19,4,7,3,17,13,4
+2019,Sheffield United,1,15,2019-12-05,Newcastle United,H,0,2,L,0,19,4,7,4,17,15,2
+2019,Sheffield United,1,16,2019-12-08,Norwich City,A,2,1,W,3,22,5,7,4,19,16,3
+2019,Sheffield United,1,17,2019-12-14,Aston Villa,H,2,0,W,3,25,6,7,4,21,16,5
+2019,Sheffield United,1,18,2019-12-21,Brighton & Hove Albion,A,1,0,W,3,28,7,7,4,22,16,6
+2019,Sheffield United,1,19,2019-12-26,Watford,H,1,1,D,1,29,7,8,4,23,17,6
+2019,Sheffield United,1,20,2019-12-29,Manchester City,A,0,2,L,0,29,7,8,5,23,19,4
+2019,Sheffield United,1,21,2020-01-02,Liverpool,A,0,2,L,0,29,7,8,6,23,21,2
+2019,Sheffield United,1,22,2020-01-10,West Ham United,H,1,0,W,3,32,8,8,6,24,21,3
+2019,Sheffield United,1,23,2020-01-18,Arsenal,A,1,1,D,1,33,8,9,6,25,22,3
+2019,Sheffield United,1,24,2020-01-21,Manchester City,H,0,1,L,0,33,8,9,7,25,23,2
+2019,Sheffield United,1,25,2020-02-01,Crystal Palace,A,1,0,W,3,36,9,9,7,26,23,3
+2019,Sheffield United,1,26,2020-02-09,AFC Bournemouth,H,2,1,W,3,39,10,9,7,28,24,4
+2019,Sheffield United,1,27,2020-02-22,Brighton & Hove Albion,H,1,1,D,1,40,10,10,7,29,25,4
+2019,Sheffield United,1,28,2020-03-07,Norwich City,H,1,0,W,3,43,11,10,7,30,25,5
+2019,Sheffield United,1,29,2020-06-17,Aston Villa,A,0,0,D,1,44,11,11,7,30,25,5
+2019,Sheffield United,1,30,2020-06-21,Newcastle United,A,0,3,L,0,44,11,11,8,30,28,2
+2019,Sheffield United,1,31,2020-06-24,Manchester United,A,0,3,L,0,44,11,11,9,30,31,-1
+2019,Sheffield United,1,32,2020-07-02,Tottenham Hotspur,H,3,1,W,3,47,12,11,9,33,32,1
+2019,Sheffield United,1,33,2020-07-05,Burnley,A,1,1,D,1,48,12,12,9,34,33,1
+2019,Sheffield United,1,34,2020-07-08,Wolverhampton Wanderers,H,1,0,W,3,51,13,12,9,35,33,2
+2019,Sheffield United,1,35,2020-07-11,Chelsea,H,3,0,W,3,54,14,12,9,38,33,5
+2019,Sheffield United,1,36,2020-07-16,Leicester City,A,0,2,L,0,54,14,12,10,38,35,3
+2019,Sheffield United,1,37,2020-07-20,Everton,H,0,1,L,0,54,14,12,11,38,36,2
+2019,Sheffield United,1,38,2020-07-26,Southampton,A,1,3,L,0,54,14,12,12,39,39,0
+2020,Fulham,0,1,2020-09-12,Arsenal,H,0,3,L,0,0,0,0,1,0,3,-3
+2020,Fulham,0,2,2020-09-19,Leeds United,A,3,4,L,0,0,0,0,2,3,7,-4
+2020,Fulham,0,3,2020-09-28,Aston Villa,H,0,3,L,0,0,0,0,3,3,10,-7
+2020,Fulham,0,4,2020-10-04,Wolverhampton Wanderers,A,0,1,L,0,0,0,0,4,3,11,-8
+2020,Fulham,0,5,2020-10-18,Sheffield United,A,1,1,D,1,1,0,1,4,4,12,-8
+2020,Fulham,0,6,2020-10-24,Crystal Palace,H,1,2,L,0,1,0,1,5,5,14,-9
+2020,Fulham,0,7,2020-11-02,West Bromwich Albion,H,2,0,W,3,4,1,1,5,7,14,-7
+2020,Fulham,0,8,2020-11-07,West Ham United,A,0,1,L,0,4,1,1,6,7,15,-8
+2020,Fulham,0,9,2020-11-22,Everton,H,2,3,L,0,4,1,1,7,9,18,-9
+2020,Fulham,0,10,2020-11-30,Leicester City,A,2,1,W,3,7,2,1,7,11,19,-8
+2020,Fulham,0,11,2020-12-05,Manchester City,A,0,2,L,0,7,2,1,8,11,21,-10
+2020,Fulham,0,12,2020-12-13,Liverpool,H,1,1,D,1,8,2,2,8,12,22,-10
+2020,Fulham,0,13,2020-12-16,Brighton & Hove Albion,H,0,0,D,1,9,2,3,8,12,22,-10
+2020,Fulham,0,14,2020-12-19,Newcastle United,A,1,1,D,1,10,2,4,8,13,23,-10
+2020,Fulham,0,15,2020-12-26,Southampton,H,0,0,D,1,11,2,5,8,13,23,-10
+2020,Fulham,0,16,2021-01-13,Tottenham Hotspur,A,1,1,D,1,12,2,6,8,14,24,-10
+2020,Fulham,0,17,2021-01-16,Chelsea,H,0,1,L,0,12,2,6,9,14,25,-11
+2020,Fulham,0,18,2021-01-20,Manchester United,H,1,2,L,0,12,2,6,10,15,27,-12
+2020,Fulham,0,19,2021-01-27,Brighton & Hove Albion,A,0,0,D,1,13,2,7,10,15,27,-12
+2020,Fulham,0,20,2021-01-30,West Bromwich Albion,A,2,2,D,1,14,2,8,10,17,29,-12
+2020,Fulham,0,21,2021-02-03,Leicester City,H,0,2,L,0,14,2,8,11,17,31,-14
+2020,Fulham,0,22,2021-02-06,West Ham United,H,0,0,D,1,15,2,9,11,17,31,-14
+2020,Fulham,0,23,2021-02-14,Everton,A,2,0,W,3,18,3,9,11,19,31,-12
+2020,Fulham,0,24,2021-02-17,Burnley,A,1,1,D,1,19,3,10,11,20,32,-12
+2020,Fulham,0,25,2021-02-20,Sheffield United,H,1,0,W,3,22,4,10,11,21,32,-11
+2020,Fulham,0,26,2021-02-28,Crystal Palace,A,0,0,D,1,23,4,11,11,21,32,-11
+2020,Fulham,0,27,2021-03-04,Tottenham Hotspur,H,0,1,L,0,23,4,11,12,21,33,-12
+2020,Fulham,0,28,2021-03-07,Liverpool,A,1,0,W,3,26,5,11,12,22,33,-11
+2020,Fulham,0,29,2021-03-13,Manchester City,H,0,3,L,0,26,5,11,13,22,36,-14
+2020,Fulham,0,30,2021-03-19,Leeds United,H,1,2,L,0,26,5,11,14,23,38,-15
+2020,Fulham,0,31,2021-04-04,Aston Villa,A,1,3,L,0,26,5,11,15,24,41,-17
+2020,Fulham,0,32,2021-04-09,Wolverhampton Wanderers,H,0,1,L,0,26,5,11,16,24,42,-18
+2020,Fulham,0,33,2021-04-18,Arsenal,A,1,1,D,1,27,5,12,16,25,43,-18
+2020,Fulham,0,34,2021-05-01,Chelsea,A,0,2,L,0,27,5,12,17,25,45,-20
+2020,Fulham,0,35,2021-05-10,Burnley,H,0,2,L,0,27,5,12,18,25,47,-22
+2020,Fulham,0,36,2021-05-15,Southampton,A,1,3,L,0,27,5,12,19,26,50,-24
+2020,Fulham,0,37,2021-05-18,Manchester United,A,1,1,D,1,28,5,13,19,27,51,-24
+2020,Fulham,0,38,2021-05-23,Newcastle United,H,0,2,L,0,28,5,13,20,27,53,-26
+2020,Leeds United,1,1,2020-09-12,Liverpool,A,3,4,L,0,0,0,0,1,3,4,-1
+2020,Leeds United,1,2,2020-09-19,Fulham,H,4,3,W,3,3,1,0,1,7,7,0
+2020,Leeds United,1,3,2020-09-27,Sheffield United,A,1,0,W,3,6,2,0,1,8,7,1
+2020,Leeds United,1,4,2020-10-03,Manchester City,H,1,1,D,1,7,2,1,1,9,8,1
+2020,Leeds United,1,5,2020-10-19,Wolverhampton Wanderers,H,0,1,L,0,7,2,1,2,9,9,0
+2020,Leeds United,1,6,2020-10-23,Aston Villa,A,3,0,W,3,10,3,1,2,12,9,3
+2020,Leeds United,1,7,2020-11-02,Leicester City,H,1,4,L,0,10,3,1,3,13,13,0
+2020,Leeds United,1,8,2020-11-07,Crystal Palace,A,1,4,L,0,10,3,1,4,14,17,-3
+2020,Leeds United,1,9,2020-11-22,Arsenal,H,0,0,D,1,11,3,2,4,14,17,-3
+2020,Leeds United,1,10,2020-11-28,Everton,A,1,0,W,3,14,4,2,4,15,17,-2
+2020,Leeds United,1,11,2020-12-05,Chelsea,A,1,3,L,0,14,4,2,5,16,20,-4
+2020,Leeds United,1,12,2020-12-11,West Ham United,H,1,2,L,0,14,4,2,6,17,22,-5
+2020,Leeds United,1,13,2020-12-16,Newcastle United,H,5,2,W,3,17,5,2,6,22,24,-2
+2020,Leeds United,1,14,2020-12-20,Manchester United,A,2,6,L,0,17,5,2,7,24,30,-6
+2020,Leeds United,1,15,2020-12-27,Burnley,H,1,0,W,3,20,6,2,7,25,30,-5
+2020,Leeds United,1,16,2020-12-29,West Bromwich Albion,A,5,0,W,3,23,7,2,7,30,30,0
+2020,Leeds United,1,17,2021-01-02,Tottenham Hotspur,A,0,3,L,0,23,7,2,8,30,33,-3
+2020,Leeds United,1,18,2021-01-16,Brighton & Hove Albion,H,0,1,L,0,23,7,2,9,30,34,-4
+2020,Leeds United,1,19,2021-01-26,Newcastle United,A,2,1,W,3,26,8,2,9,32,35,-3
+2020,Leeds United,1,20,2021-01-31,Leicester City,A,3,1,W,3,29,9,2,9,35,36,-1
+2020,Leeds United,1,21,2021-02-03,Everton,H,1,2,L,0,29,9,2,10,36,38,-2
+2020,Leeds United,1,22,2021-02-08,Crystal Palace,H,2,0,W,3,32,10,2,10,38,38,0
+2020,Leeds United,1,23,2021-02-14,Arsenal,A,2,4,L,0,32,10,2,11,40,42,-2
+2020,Leeds United,1,24,2021-02-19,Wolverhampton Wanderers,A,0,1,L,0,32,10,2,12,40,43,-3
+2020,Leeds United,1,25,2021-02-23,Southampton,H,3,0,W,3,35,11,2,12,43,43,0
+2020,Leeds United,1,26,2021-02-27,Aston Villa,H,0,1,L,0,35,11,2,13,43,44,-1
+2020,Leeds United,1,27,2021-03-08,West Ham United,A,0,2,L,0,35,11,2,14,43,46,-3
+2020,Leeds United,1,28,2021-03-13,Chelsea,H,0,0,D,1,36,11,3,14,43,46,-3
+2020,Leeds United,1,29,2021-03-19,Fulham,A,2,1,W,3,39,12,3,14,45,47,-2
+2020,Leeds United,1,30,2021-04-03,Sheffield United,H,2,1,W,3,42,13,3,14,47,48,-1
+2020,Leeds United,1,31,2021-04-10,Manchester City,A,2,1,W,3,45,14,3,14,49,49,0
+2020,Leeds United,1,32,2021-04-19,Liverpool,H,1,1,D,1,46,14,4,14,50,50,0
+2020,Leeds United,1,33,2021-04-25,Manchester United,H,0,0,D,1,47,14,5,14,50,50,0
+2020,Leeds United,1,34,2021-05-01,Brighton & Hove Albion,A,0,2,L,0,47,14,5,15,50,52,-2
+2020,Leeds United,1,35,2021-05-08,Tottenham Hotspur,H,3,1,W,3,50,15,5,15,53,53,0
+2020,Leeds United,1,36,2021-05-15,Burnley,A,4,0,W,3,53,16,5,15,57,53,4
+2020,Leeds United,1,37,2021-05-18,Southampton,A,2,0,W,3,56,17,5,15,59,53,6
+2020,Leeds United,1,38,2021-05-23,West Bromwich Albion,H,3,1,W,3,59,18,5,15,62,54,8
+2020,West Bromwich Albion,0,1,2020-09-13,Leicester City,H,0,3,L,0,0,0,0,1,0,3,-3
+2020,West Bromwich Albion,0,2,2020-09-19,Everton,A,2,5,L,0,0,0,0,2,2,8,-6
+2020,West Bromwich Albion,0,3,2020-09-26,Chelsea,H,3,3,D,1,1,0,1,2,5,11,-6
+2020,West Bromwich Albion,0,4,2020-10-04,Southampton,A,0,2,L,0,1,0,1,3,5,13,-8
+2020,West Bromwich Albion,0,5,2020-10-19,Burnley,H,0,0,D,1,2,0,2,3,5,13,-8
+2020,West Bromwich Albion,0,6,2020-10-26,Brighton & Hove Albion,A,1,1,D,1,3,0,3,3,6,14,-8
+2020,West Bromwich Albion,0,7,2020-11-02,Fulham,A,0,2,L,0,3,0,3,4,6,16,-10
+2020,West Bromwich Albion,0,8,2020-11-08,Tottenham Hotspur,H,0,1,L,0,3,0,3,5,6,17,-11
+2020,West Bromwich Albion,0,9,2020-11-21,Manchester United,A,0,1,L,0,3,0,3,6,6,18,-12
+2020,West Bromwich Albion,0,10,2020-11-28,Sheffield United,H,1,0,W,3,6,1,3,6,7,18,-11
+2020,West Bromwich Albion,0,11,2020-12-06,Crystal Palace,H,1,5,L,0,6,1,3,7,8,23,-15
+2020,West Bromwich Albion,0,12,2020-12-12,Newcastle United,A,1,2,L,0,6,1,3,8,9,25,-16
+2020,West Bromwich Albion,0,13,2020-12-15,Manchester City,A,1,1,D,1,7,1,4,8,10,26,-16
+2020,West Bromwich Albion,0,14,2020-12-20,Aston Villa,H,0,3,L,0,7,1,4,9,10,29,-19
+2020,West Bromwich Albion,0,15,2020-12-27,Liverpool,A,1,1,D,1,8,1,5,9,11,30,-19
+2020,West Bromwich Albion,0,16,2020-12-29,Leeds United,H,0,5,L,0,8,1,5,10,11,35,-24
+2020,West Bromwich Albion,0,17,2021-01-02,Arsenal,H,0,4,L,0,8,1,5,11,11,39,-28
+2020,West Bromwich Albion,0,18,2021-01-16,Wolverhampton Wanderers,A,3,2,W,3,11,2,5,11,14,41,-27
+2020,West Bromwich Albion,0,19,2021-01-19,West Ham United,A,1,2,L,0,11,2,5,12,15,43,-28
+2020,West Bromwich Albion,0,20,2021-01-26,Manchester City,H,0,5,L,0,11,2,5,13,15,48,-33
+2020,West Bromwich Albion,0,21,2021-01-30,Fulham,H,2,2,D,1,12,2,6,13,17,50,-33
+2020,West Bromwich Albion,0,22,2021-02-02,Sheffield United,A,1,2,L,0,12,2,6,14,18,52,-34
+2020,West Bromwich Albion,0,23,2021-02-07,Tottenham Hotspur,A,0,2,L,0,12,2,6,15,18,54,-36
+2020,West Bromwich Albion,0,24,2021-02-14,Manchester United,H,1,1,D,1,13,2,7,15,19,55,-36
+2020,West Bromwich Albion,0,25,2021-02-20,Burnley,A,0,0,D,1,14,2,8,15,19,55,-36
+2020,West Bromwich Albion,0,26,2021-02-27,Brighton & Hove Albion,H,1,0,W,3,17,3,8,15,20,55,-35
+2020,West Bromwich Albion,0,27,2021-03-04,Everton,H,0,1,L,0,17,3,8,16,20,56,-36
+2020,West Bromwich Albion,0,28,2021-03-07,Newcastle United,H,0,0,D,1,18,3,9,16,20,56,-36
+2020,West Bromwich Albion,0,29,2021-03-13,Crystal Palace,A,0,1,L,0,18,3,9,17,20,57,-37
+2020,West Bromwich Albion,0,30,2021-04-03,Chelsea,A,5,2,W,3,21,4,9,17,25,59,-34
+2020,West Bromwich Albion,0,31,2021-04-12,Southampton,H,3,0,W,3,24,5,9,17,28,59,-31
+2020,West Bromwich Albion,0,32,2021-04-22,Leicester City,A,0,3,L,0,24,5,9,18,28,62,-34
+2020,West Bromwich Albion,0,33,2021-04-25,Aston Villa,A,2,2,D,1,25,5,10,18,30,64,-34
+2020,West Bromwich Albion,0,34,2021-05-03,Wolverhampton Wanderers,H,1,1,D,1,26,5,11,18,31,65,-34
+2020,West Bromwich Albion,0,35,2021-05-09,Arsenal,A,1,3,L,0,26,5,11,19,32,68,-36
+2020,West Bromwich Albion,0,36,2021-05-16,Liverpool,H,1,2,L,0,26,5,11,20,33,70,-37
+2020,West Bromwich Albion,0,37,2021-05-19,West Ham United,H,1,3,L,0,26,5,11,21,34,73,-39
+2020,West Bromwich Albion,0,38,2021-05-23,Leeds United,A,1,3,L,0,26,5,11,22,35,76,-41
+2021,Brentford,1,1,2021-08-13,Arsenal,H,2,0,W,3,3,1,0,0,2,0,2
+2021,Brentford,1,2,2021-08-21,Crystal Palace,A,0,0,D,1,4,1,1,0,2,0,2
+2021,Brentford,1,3,2021-08-28,Aston Villa,A,1,1,D,1,5,1,2,0,3,1,2
+2021,Brentford,1,4,2021-09-11,Brighton & Hove Albion,H,0,1,L,0,5,1,2,1,3,2,1
+2021,Brentford,1,5,2021-09-18,Wolverhampton Wanderers,A,2,0,W,3,8,2,2,1,5,2,3
+2021,Brentford,1,6,2021-09-25,Liverpool,H,3,3,D,1,9,2,3,1,8,5,3
+2021,Brentford,1,7,2021-10-03,West Ham United,A,2,1,W,3,12,3,3,1,10,6,4
+2021,Brentford,1,8,2021-10-16,Chelsea,H,0,1,L,0,12,3,3,2,10,7,3
+2021,Brentford,1,9,2021-10-24,Leicester City,H,1,2,L,0,12,3,3,3,11,9,2
+2021,Brentford,1,10,2021-10-30,Burnley,A,1,3,L,0,12,3,3,4,12,12,0
+2021,Brentford,1,11,2021-11-06,Norwich City,H,1,2,L,0,12,3,3,5,13,14,-1
+2021,Brentford,1,12,2021-11-20,Newcastle United,A,3,3,D,1,13,3,4,5,16,17,-1
+2021,Brentford,1,13,2021-11-28,Everton,H,1,0,W,3,16,4,4,5,17,17,0
+2021,Brentford,1,14,2021-12-02,Tottenham Hotspur,A,0,2,L,0,16,4,4,6,17,19,-2
+2021,Brentford,1,15,2021-12-05,Leeds United,A,2,2,D,1,17,4,5,6,19,21,-2
+2021,Brentford,1,16,2021-12-10,Watford,H,2,1,W,3,20,5,5,6,21,22,-1
+2021,Brentford,1,17,2021-12-26,Brighton & Hove Albion,A,0,2,L,0,20,5,5,7,21,24,-3
+2021,Brentford,1,18,2021-12-29,Manchester City,H,0,1,L,0,20,5,5,8,21,25,-4
+2021,Brentford,1,19,2022-01-02,Aston Villa,H,2,1,W,3,23,6,5,8,23,26,-3
+2021,Brentford,1,20,2022-01-11,Southampton,A,1,4,L,0,23,6,5,9,24,30,-6
+2021,Brentford,1,21,2022-01-16,Liverpool,A,0,3,L,0,23,6,5,10,24,33,-9
+2021,Brentford,1,22,2022-01-19,Manchester United,H,1,3,L,0,23,6,5,11,25,36,-11
+2021,Brentford,1,23,2022-01-22,Wolverhampton Wanderers,H,1,2,L,0,23,6,5,12,26,38,-12
+2021,Brentford,1,24,2022-02-09,Manchester City,A,0,2,L,0,23,6,5,13,26,40,-14
+2021,Brentford,1,25,2022-02-12,Crystal Palace,H,0,0,D,1,24,6,6,13,26,40,-14
+2021,Brentford,1,26,2022-02-19,Arsenal,A,1,2,L,0,24,6,6,14,27,42,-15
+2021,Brentford,1,27,2022-02-26,Newcastle United,H,0,2,L,0,24,6,6,15,27,44,-17
+2021,Brentford,1,28,2022-03-05,Norwich City,A,3,1,W,3,27,7,6,15,30,45,-15
+2021,Brentford,1,29,2022-03-12,Burnley,H,2,0,W,3,30,8,6,15,32,45,-13
+2021,Brentford,1,30,2022-03-20,Leicester City,A,1,2,L,0,30,8,6,16,33,47,-14
+2021,Brentford,1,31,2022-04-02,Chelsea,A,4,1,W,3,33,9,6,16,37,48,-11
+2021,Brentford,1,32,2022-04-10,West Ham United,H,2,0,W,3,36,10,6,16,39,48,-9
+2021,Brentford,1,33,2022-04-16,Watford,A,2,1,W,3,39,11,6,16,41,49,-8
+2021,Brentford,1,34,2022-04-23,Tottenham Hotspur,H,0,0,D,1,40,11,7,16,41,49,-8
+2021,Brentford,1,35,2022-05-02,Manchester United,A,0,3,L,0,40,11,7,17,41,52,-11
+2021,Brentford,1,36,2022-05-07,Southampton,H,3,0,W,3,43,12,7,17,44,52,-8
+2021,Brentford,1,37,2022-05-15,Everton,A,3,2,W,3,46,13,7,17,47,54,-7
+2021,Brentford,1,38,2022-05-22,Leeds United,H,1,2,L,0,46,13,7,18,48,56,-8
+2021,Norwich City,0,1,2021-08-14,Liverpool,H,0,3,L,0,0,0,0,1,0,3,-3
+2021,Norwich City,0,2,2021-08-21,Manchester City,A,0,5,L,0,0,0,0,2,0,8,-8
+2021,Norwich City,0,3,2021-08-28,Leicester City,H,1,2,L,0,0,0,0,3,1,10,-9
+2021,Norwich City,0,4,2021-09-11,Arsenal,A,0,1,L,0,0,0,0,4,1,11,-10
+2021,Norwich City,0,5,2021-09-18,Watford,H,1,3,L,0,0,0,0,5,2,14,-12
+2021,Norwich City,0,6,2021-09-25,Everton,A,0,2,L,0,0,0,0,6,2,16,-14
+2021,Norwich City,0,7,2021-10-02,Burnley,A,0,0,D,1,1,0,1,6,2,16,-14
+2021,Norwich City,0,8,2021-10-16,Brighton & Hove Albion,H,0,0,D,1,2,0,2,6,2,16,-14
+2021,Norwich City,0,9,2021-10-23,Chelsea,A,0,7,L,0,2,0,2,7,2,23,-21
+2021,Norwich City,0,10,2021-10-31,Leeds United,H,1,2,L,0,2,0,2,8,3,25,-22
+2021,Norwich City,0,11,2021-11-06,Brentford,A,2,1,W,3,5,1,2,8,5,26,-21
+2021,Norwich City,0,12,2021-11-20,Southampton,H,2,1,W,3,8,2,2,8,7,27,-20
+2021,Norwich City,0,13,2021-11-27,Wolverhampton Wanderers,H,0,0,D,1,9,2,3,8,7,27,-20
+2021,Norwich City,0,14,2021-11-30,Newcastle United,A,1,1,D,1,10,2,4,8,8,28,-20
+2021,Norwich City,0,15,2021-12-05,Tottenham Hotspur,A,0,3,L,0,10,2,4,9,8,31,-23
+2021,Norwich City,0,16,2021-12-11,Manchester United,H,0,1,L,0,10,2,4,10,8,32,-24
+2021,Norwich City,0,17,2021-12-14,Aston Villa,H,0,2,L,0,10,2,4,11,8,34,-26
+2021,Norwich City,0,18,2021-12-26,Arsenal,H,0,5,L,0,10,2,4,12,8,39,-31
+2021,Norwich City,0,19,2021-12-28,Crystal Palace,A,0,3,L,0,10,2,4,13,8,42,-34
+2021,Norwich City,0,20,2022-01-12,West Ham United,A,0,2,L,0,10,2,4,14,8,44,-36
+2021,Norwich City,0,21,2022-01-15,Everton,H,2,1,W,3,13,3,4,14,10,45,-35
+2021,Norwich City,0,22,2022-01-21,Watford,A,3,0,W,3,16,4,4,14,13,45,-32
+2021,Norwich City,0,23,2022-02-09,Crystal Palace,H,1,1,D,1,17,4,5,14,14,46,-32
+2021,Norwich City,0,24,2022-02-12,Manchester City,H,0,4,L,0,17,4,5,15,14,50,-36
+2021,Norwich City,0,25,2022-02-19,Liverpool,A,1,3,L,0,17,4,5,16,15,53,-38
+2021,Norwich City,0,26,2022-02-25,Southampton,A,0,2,L,0,17,4,5,17,15,55,-40
+2021,Norwich City,0,27,2022-03-05,Brentford,H,1,3,L,0,17,4,5,18,16,58,-42
+2021,Norwich City,0,28,2022-03-10,Chelsea,H,1,3,L,0,17,4,5,19,17,61,-44
+2021,Norwich City,0,29,2022-03-13,Leeds United,A,1,2,L,0,17,4,5,20,18,63,-45
+2021,Norwich City,0,30,2022-04-02,Brighton & Hove Albion,A,0,0,D,1,18,4,6,20,18,63,-45
+2021,Norwich City,0,31,2022-04-10,Burnley,H,2,0,W,3,21,5,6,20,20,63,-43
+2021,Norwich City,0,32,2022-04-16,Manchester United,A,2,3,L,0,21,5,6,21,22,66,-44
+2021,Norwich City,0,33,2022-04-23,Newcastle United,H,0,3,L,0,21,5,6,22,22,69,-47
+2021,Norwich City,0,34,2022-04-30,Aston Villa,A,0,2,L,0,21,5,6,23,22,71,-49
+2021,Norwich City,0,35,2022-05-08,West Ham United,H,0,4,L,0,21,5,6,24,22,75,-53
+2021,Norwich City,0,36,2022-05-11,Leicester City,A,0,3,L,0,21,5,6,25,22,78,-56
+2021,Norwich City,0,37,2022-05-15,Wolverhampton Wanderers,A,1,1,D,1,22,5,7,25,23,79,-56
+2021,Norwich City,0,38,2022-05-22,Tottenham Hotspur,H,0,5,L,0,22,5,7,26,23,84,-61
+2021,Watford,0,1,2021-08-14,Aston Villa,H,3,2,W,3,3,1,0,0,3,2,1
+2021,Watford,0,2,2021-08-21,Brighton & Hove Albion,A,0,2,L,0,3,1,0,1,3,4,-1
+2021,Watford,0,3,2021-08-29,Tottenham Hotspur,A,0,1,L,0,3,1,0,2,3,5,-2
+2021,Watford,0,4,2021-09-11,Wolverhampton Wanderers,H,0,2,L,0,3,1,0,3,3,7,-4
+2021,Watford,0,5,2021-09-18,Norwich City,A,3,1,W,3,6,2,0,3,6,8,-2
+2021,Watford,0,6,2021-09-25,Newcastle United,H,1,1,D,1,7,2,1,3,7,9,-2
+2021,Watford,0,7,2021-10-02,Leeds United,A,0,1,L,0,7,2,1,4,7,10,-3
+2021,Watford,0,8,2021-10-16,Liverpool,H,0,5,L,0,7,2,1,5,7,15,-8
+2021,Watford,0,9,2021-10-23,Everton,A,5,2,W,3,10,3,1,5,12,17,-5
+2021,Watford,0,10,2021-10-30,Southampton,H,0,1,L,0,10,3,1,6,12,18,-6
+2021,Watford,0,11,2021-11-07,Arsenal,A,0,1,L,0,10,3,1,7,12,19,-7
+2021,Watford,0,12,2021-11-20,Manchester United,H,4,1,W,3,13,4,1,7,16,20,-4
+2021,Watford,0,13,2021-11-28,Leicester City,A,2,4,L,0,13,4,1,8,18,24,-6
+2021,Watford,0,14,2021-12-01,Chelsea,H,1,2,L,0,13,4,1,9,19,26,-7
+2021,Watford,0,15,2021-12-04,Manchester City,H,1,3,L,0,13,4,1,10,20,29,-9
+2021,Watford,0,16,2021-12-10,Brentford,A,1,2,L,0,13,4,1,11,21,31,-10
+2021,Watford,0,17,2021-12-28,West Ham United,H,1,4,L,0,13,4,1,12,22,35,-13
+2021,Watford,0,18,2022-01-01,Tottenham Hotspur,H,0,1,L,0,13,4,1,13,22,36,-14
+2021,Watford,0,19,2022-01-15,Newcastle United,A,1,1,D,1,14,4,2,13,23,37,-14
+2021,Watford,0,20,2022-01-21,Norwich City,H,0,3,L,0,14,4,2,14,23,40,-17
+2021,Watford,0,21,2022-02-05,Burnley,A,0,0,D,1,15,4,3,14,23,40,-17
+2021,Watford,0,22,2022-02-08,West Ham United,A,0,1,L,0,15,4,3,15,23,41,-18
+2021,Watford,0,23,2022-02-12,Brighton & Hove Albion,H,0,2,L,0,15,4,3,16,23,43,-20
+2021,Watford,0,24,2022-02-19,Aston Villa,A,1,0,W,3,18,5,3,16,24,43,-19
+2021,Watford,0,25,2022-02-23,Crystal Palace,H,1,4,L,0,18,5,3,17,25,47,-22
+2021,Watford,0,26,2022-02-26,Manchester United,A,0,0,D,1,19,5,4,17,25,47,-22
+2021,Watford,0,27,2022-03-06,Arsenal,H,2,3,L,0,19,5,4,18,27,50,-23
+2021,Watford,0,28,2022-03-10,Wolverhampton Wanderers,A,0,4,L,0,19,5,4,19,27,54,-27
+2021,Watford,0,29,2022-03-13,Southampton,A,2,1,W,3,22,6,4,19,29,55,-26
+2021,Watford,0,30,2022-04-02,Liverpool,A,0,2,L,0,22,6,4,20,29,57,-28
+2021,Watford,0,31,2022-04-09,Leeds United,H,0,3,L,0,22,6,4,21,29,60,-31
+2021,Watford,0,32,2022-04-16,Brentford,H,1,2,L,0,22,6,4,22,30,62,-32
+2021,Watford,0,33,2022-04-23,Manchester City,A,1,5,L,0,22,6,4,23,31,67,-36
+2021,Watford,0,34,2022-04-30,Burnley,H,1,2,L,0,22,6,4,24,32,69,-37
+2021,Watford,0,35,2022-05-07,Crystal Palace,A,0,1,L,0,22,6,4,25,32,70,-38
+2021,Watford,0,36,2022-05-11,Everton,H,0,0,D,1,23,6,5,25,32,70,-38
+2021,Watford,0,37,2022-05-15,Leicester City,H,1,5,L,0,23,6,5,26,33,75,-42
+2021,Watford,0,38,2022-05-22,Chelsea,A,1,2,L,0,23,6,5,27,34,77,-43
+2022,AFC Bournemouth,1,1,2022-08-06,Aston Villa,H,2,0,W,3,3,1,0,0,2,0,2
+2022,AFC Bournemouth,1,2,2022-08-13,Manchester City,A,0,4,L,0,3,1,0,1,2,4,-2
+2022,AFC Bournemouth,1,3,2022-08-20,Arsenal,H,0,3,L,0,3,1,0,2,2,7,-5
+2022,AFC Bournemouth,1,4,2022-08-27,Liverpool,A,0,9,L,0,3,1,0,3,2,16,-14
+2022,AFC Bournemouth,1,5,2022-08-31,Wolverhampton Wanderers,H,0,0,D,1,4,1,1,3,2,16,-14
+2022,AFC Bournemouth,1,6,2022-09-03,Nottingham Forest,A,3,2,W,3,7,2,1,3,5,18,-13
+2022,AFC Bournemouth,1,7,2022-09-17,Newcastle United,A,1,1,D,1,8,2,2,3,6,19,-13
+2022,AFC Bournemouth,1,8,2022-10-01,Brentford,H,0,0,D,1,9,2,3,3,6,19,-13
+2022,AFC Bournemouth,1,9,2022-10-08,Leicester City,H,2,1,W,3,12,3,3,3,8,20,-12
+2022,AFC Bournemouth,1,10,2022-10-15,Fulham,A,2,2,D,1,13,3,4,3,10,22,-12
+2022,AFC Bournemouth,1,11,2022-10-19,Southampton,H,0,1,L,0,13,3,4,4,10,23,-13
+2022,AFC Bournemouth,1,12,2022-10-24,West Ham United,A,0,2,L,0,13,3,4,5,10,25,-15
+2022,AFC Bournemouth,1,13,2022-10-29,Tottenham Hotspur,H,2,3,L,0,13,3,4,6,12,28,-16
+2022,AFC Bournemouth,1,14,2022-11-05,Leeds United,A,3,4,L,0,13,3,4,7,15,32,-17
+2022,AFC Bournemouth,1,15,2022-11-12,Everton,H,3,0,W,3,16,4,4,7,18,32,-14
+2022,AFC Bournemouth,1,16,2022-12-27,Chelsea,A,0,2,L,0,16,4,4,8,18,34,-16
+2022,AFC Bournemouth,1,17,2022-12-31,Crystal Palace,H,0,2,L,0,16,4,4,9,18,36,-18
+2022,AFC Bournemouth,1,18,2023-01-03,Manchester United,A,0,3,L,0,16,4,4,10,18,39,-21
+2022,AFC Bournemouth,1,19,2023-01-14,Brentford,A,0,2,L,0,16,4,4,11,18,41,-23
+2022,AFC Bournemouth,1,20,2023-01-21,Nottingham Forest,H,1,1,D,1,17,4,5,11,19,42,-23
+2022,AFC Bournemouth,1,21,2023-02-04,Brighton & Hove Albion,A,0,1,L,0,17,4,5,12,19,43,-24
+2022,AFC Bournemouth,1,22,2023-02-11,Newcastle United,H,1,1,D,1,18,4,6,12,20,44,-24
+2022,AFC Bournemouth,1,23,2023-02-18,Wolverhampton Wanderers,A,1,0,W,3,21,5,6,12,21,44,-23
+2022,AFC Bournemouth,1,24,2023-02-25,Manchester City,H,1,4,L,0,21,5,6,13,22,48,-26
+2022,AFC Bournemouth,1,25,2023-03-04,Arsenal,A,2,3,L,0,21,5,6,14,24,51,-27
+2022,AFC Bournemouth,1,26,2023-03-11,Liverpool,H,1,0,W,3,24,6,6,14,25,51,-26
+2022,AFC Bournemouth,1,27,2023-03-18,Aston Villa,A,0,3,L,0,24,6,6,15,25,54,-29
+2022,AFC Bournemouth,1,28,2023-04-01,Fulham,H,2,1,W,3,27,7,6,15,27,55,-28
+2022,AFC Bournemouth,1,29,2023-04-04,Brighton & Hove Albion,H,0,2,L,0,27,7,6,16,27,57,-30
+2022,AFC Bournemouth,1,30,2023-04-08,Leicester City,A,1,0,W,3,30,8,6,16,28,57,-29
+2022,AFC Bournemouth,1,31,2023-04-15,Tottenham Hotspur,A,3,2,W,3,33,9,6,16,31,59,-28
+2022,AFC Bournemouth,1,32,2023-04-23,West Ham United,H,0,4,L,0,33,9,6,17,31,63,-32
+2022,AFC Bournemouth,1,33,2023-04-27,Southampton,A,1,0,W,3,36,10,6,17,32,63,-31
+2022,AFC Bournemouth,1,34,2023-04-30,Leeds United,H,4,1,W,3,39,11,6,17,36,64,-28
+2022,AFC Bournemouth,1,35,2023-05-06,Chelsea,H,1,3,L,0,39,11,6,18,37,67,-30
+2022,AFC Bournemouth,1,36,2023-05-13,Crystal Palace,A,0,2,L,0,39,11,6,19,37,69,-32
+2022,AFC Bournemouth,1,37,2023-05-20,Manchester United,H,0,1,L,0,39,11,6,20,37,70,-33
+2022,AFC Bournemouth,1,38,2023-05-28,Everton,A,0,1,L,0,39,11,6,21,37,71,-34
+2022,Fulham,1,1,2022-08-06,Liverpool,H,2,2,D,1,1,0,1,0,2,2,0
+2022,Fulham,1,2,2022-08-13,Wolverhampton Wanderers,A,0,0,D,1,2,0,2,0,2,2,0
+2022,Fulham,1,3,2022-08-20,Brentford,H,3,2,W,3,5,1,2,0,5,4,1
+2022,Fulham,1,4,2022-08-27,Arsenal,A,1,2,L,0,5,1,2,1,6,6,0
+2022,Fulham,1,5,2022-08-30,Brighton & Hove Albion,H,2,1,W,3,8,2,2,1,8,7,1
+2022,Fulham,1,6,2022-09-03,Tottenham Hotspur,A,1,2,L,0,8,2,2,2,9,9,0
+2022,Fulham,1,7,2022-09-16,Nottingham Forest,A,3,2,W,3,11,3,2,2,12,11,1
+2022,Fulham,1,8,2022-10-01,Newcastle United,H,1,4,L,0,11,3,2,3,13,15,-2
+2022,Fulham,1,9,2022-10-09,West Ham United,A,1,3,L,0,11,3,2,4,14,18,-4
+2022,Fulham,1,10,2022-10-15,AFC Bournemouth,H,2,2,D,1,12,3,3,4,16,20,-4
+2022,Fulham,1,11,2022-10-20,Aston Villa,H,3,0,W,3,15,4,3,4,19,20,-1
+2022,Fulham,1,12,2022-10-23,Leeds United,A,3,2,W,3,18,5,3,4,22,22,0
+2022,Fulham,1,13,2022-10-29,Everton,H,0,0,D,1,19,5,4,4,22,22,0
+2022,Fulham,1,14,2022-11-05,Manchester City,A,1,2,L,0,19,5,4,5,23,24,-1
+2022,Fulham,1,15,2022-11-13,Manchester United,H,1,2,L,0,19,5,4,6,24,26,-2
+2022,Fulham,1,16,2022-12-26,Crystal Palace,A,3,0,W,3,22,6,4,6,27,26,1
+2022,Fulham,1,17,2022-12-31,Southampton,H,2,1,W,3,25,7,4,6,29,27,2
+2022,Fulham,1,18,2023-01-03,Leicester City,A,1,0,W,3,28,8,4,6,30,27,3
+2022,Fulham,1,19,2023-01-12,Chelsea,H,2,1,W,3,31,9,4,6,32,28,4
+2022,Fulham,1,20,2023-01-15,Newcastle United,A,0,1,L,0,31,9,4,7,32,29,3
+2022,Fulham,1,21,2023-01-23,Tottenham Hotspur,H,0,1,L,0,31,9,4,8,32,30,2
+2022,Fulham,1,22,2023-02-03,Chelsea,A,0,0,D,1,32,9,5,8,32,30,2
+2022,Fulham,1,23,2023-02-11,Nottingham Forest,H,2,0,W,3,35,10,5,8,34,30,4
+2022,Fulham,1,24,2023-02-18,Brighton & Hove Albion,A,1,0,W,3,38,11,5,8,35,30,5
+2022,Fulham,1,25,2023-02-24,Wolverhampton Wanderers,H,1,1,D,1,39,11,6,8,36,31,5
+2022,Fulham,1,26,2023-03-06,Brentford,A,2,3,L,0,39,11,6,9,38,34,4
+2022,Fulham,1,27,2023-03-12,Arsenal,H,0,3,L,0,39,11,6,10,38,37,1
+2022,Fulham,1,28,2023-04-01,AFC Bournemouth,A,1,2,L,0,39,11,6,11,39,39,0
+2022,Fulham,1,29,2023-04-08,West Ham United,H,0,1,L,0,39,11,6,12,39,40,-1
+2022,Fulham,1,30,2023-04-15,Everton,A,3,1,W,3,42,12,6,12,42,41,1
+2022,Fulham,1,31,2023-04-22,Leeds United,H,2,1,W,3,45,13,6,12,44,42,2
+2022,Fulham,1,32,2023-04-25,Aston Villa,A,0,1,L,0,45,13,6,13,44,43,1
+2022,Fulham,1,33,2023-04-30,Manchester City,H,1,2,L,0,45,13,6,14,45,45,0
+2022,Fulham,1,34,2023-05-03,Liverpool,A,0,1,L,0,45,13,6,15,45,46,-1
+2022,Fulham,1,35,2023-05-08,Leicester City,H,5,3,W,3,48,14,6,15,50,49,1
+2022,Fulham,1,36,2023-05-13,Southampton,A,2,0,W,3,51,15,6,15,52,49,3
+2022,Fulham,1,37,2023-05-20,Crystal Palace,H,2,2,D,1,52,15,7,15,54,51,3
+2022,Fulham,1,38,2023-05-28,Manchester United,A,1,2,L,0,52,15,7,16,55,53,2
+2022,Nottingham Forest,1,1,2022-08-06,Newcastle United,A,0,2,L,0,0,0,0,1,0,2,-2
+2022,Nottingham Forest,1,2,2022-08-14,West Ham United,H,1,0,W,3,3,1,0,1,1,2,-1
+2022,Nottingham Forest,1,3,2022-08-20,Everton,A,1,1,D,1,4,1,1,1,2,3,-1
+2022,Nottingham Forest,1,4,2022-08-28,Tottenham Hotspur,H,0,2,L,0,4,1,1,2,2,5,-3
+2022,Nottingham Forest,1,5,2022-08-31,Manchester City,A,0,6,L,0,4,1,1,3,2,11,-9
+2022,Nottingham Forest,1,6,2022-09-03,AFC Bournemouth,H,2,3,L,0,4,1,1,4,4,14,-10
+2022,Nottingham Forest,1,7,2022-09-16,Fulham,H,2,3,L,0,4,1,1,5,6,17,-11
+2022,Nottingham Forest,1,8,2022-10-03,Leicester City,A,0,4,L,0,4,1,1,6,6,21,-15
+2022,Nottingham Forest,1,9,2022-10-10,Aston Villa,H,1,1,D,1,5,1,2,6,7,22,-15
+2022,Nottingham Forest,1,10,2022-10-15,Wolverhampton Wanderers,A,0,1,L,0,5,1,2,7,7,23,-16
+2022,Nottingham Forest,1,11,2022-10-18,Brighton & Hove Albion,A,0,0,D,1,6,1,3,7,7,23,-16
+2022,Nottingham Forest,1,12,2022-10-22,Liverpool,H,1,0,W,3,9,2,3,7,8,23,-15
+2022,Nottingham Forest,1,13,2022-10-30,Arsenal,A,0,5,L,0,9,2,3,8,8,28,-20
+2022,Nottingham Forest,1,14,2022-11-05,Brentford,H,2,2,D,1,10,2,4,8,10,30,-20
+2022,Nottingham Forest,1,15,2022-11-12,Crystal Palace,H,1,0,W,3,13,3,4,8,11,30,-19
+2022,Nottingham Forest,1,16,2022-12-27,Manchester United,A,0,3,L,0,13,3,4,9,11,33,-22
+2022,Nottingham Forest,1,17,2023-01-01,Chelsea,H,1,1,D,1,14,3,5,9,12,34,-22
+2022,Nottingham Forest,1,18,2023-01-04,Southampton,A,1,0,W,3,17,4,5,9,13,34,-21
+2022,Nottingham Forest,1,19,2023-01-14,Leicester City,H,2,0,W,3,20,5,5,9,15,34,-19
+2022,Nottingham Forest,1,20,2023-01-21,AFC Bournemouth,A,1,1,D,1,21,5,6,9,16,35,-19
+2022,Nottingham Forest,1,21,2023-02-05,Leeds United,H,1,0,W,3,24,6,6,9,17,35,-18
+2022,Nottingham Forest,1,22,2023-02-11,Fulham,A,0,2,L,0,24,6,6,10,17,37,-20
+2022,Nottingham Forest,1,23,2023-02-18,Manchester City,H,1,1,D,1,25,6,7,10,18,38,-20
+2022,Nottingham Forest,1,24,2023-02-25,West Ham United,A,0,4,L,0,25,6,7,11,18,42,-24
+2022,Nottingham Forest,1,25,2023-03-05,Everton,H,2,2,D,1,26,6,8,11,20,44,-24
+2022,Nottingham Forest,1,26,2023-03-11,Tottenham Hotspur,A,1,3,L,0,26,6,8,12,21,47,-26
+2022,Nottingham Forest,1,27,2023-03-17,Newcastle United,H,1,2,L,0,26,6,8,13,22,49,-27
+2022,Nottingham Forest,1,28,2023-04-01,Wolverhampton Wanderers,H,1,1,D,1,27,6,9,13,23,50,-27
+2022,Nottingham Forest,1,29,2023-04-04,Leeds United,A,1,2,L,0,27,6,9,14,24,52,-28
+2022,Nottingham Forest,1,30,2023-04-08,Aston Villa,A,0,2,L,0,27,6,9,15,24,54,-30
+2022,Nottingham Forest,1,31,2023-04-16,Manchester United,H,0,2,L,0,27,6,9,16,24,56,-32
+2022,Nottingham Forest,1,32,2023-04-22,Liverpool,A,2,3,L,0,27,6,9,17,26,59,-33
+2022,Nottingham Forest,1,33,2023-04-26,Brighton & Hove Albion,H,3,1,W,3,30,7,9,17,29,60,-31
+2022,Nottingham Forest,1,34,2023-04-29,Brentford,A,1,2,L,0,30,7,9,18,30,62,-32
+2022,Nottingham Forest,1,35,2023-05-08,Southampton,H,4,3,W,3,33,8,9,18,34,65,-31
+2022,Nottingham Forest,1,36,2023-05-13,Chelsea,A,2,2,D,1,34,8,10,18,36,67,-31
+2022,Nottingham Forest,1,37,2023-05-20,Arsenal,H,1,0,W,3,37,9,10,18,37,67,-30
+2022,Nottingham Forest,1,38,2023-05-28,Crystal Palace,A,1,1,D,1,38,9,11,18,38,68,-30
+2023,Burnley,0,1,2023-08-11,Manchester City,H,0,3,L,0,0,0,0,1,0,3,-3
+2023,Burnley,0,2,2023-08-27,Aston Villa,H,1,3,L,0,0,0,0,2,1,6,-5
+2023,Burnley,0,3,2023-09-02,Tottenham Hotspur,H,2,5,L,0,0,0,0,3,3,11,-8
+2023,Burnley,0,4,2023-09-18,Nottingham Forest,A,1,1,D,1,1,0,1,3,4,12,-8
+2023,Burnley,0,5,2023-09-23,Manchester United,H,0,1,L,0,1,0,1,4,4,13,-9
+2023,Burnley,0,6,2023-09-30,Newcastle United,A,0,2,L,0,1,0,1,5,4,15,-11
+2023,Burnley,0,7,2023-10-03,Luton Town,A,2,1,W,3,4,1,1,5,6,16,-10
+2023,Burnley,0,8,2023-10-07,Chelsea,H,1,4,L,0,4,1,1,6,7,20,-13
+2023,Burnley,0,9,2023-10-21,Brentford,A,0,3,L,0,4,1,1,7,7,23,-16
+2023,Burnley,0,10,2023-10-28,AFC Bournemouth,A,1,2,L,0,4,1,1,8,8,25,-17
+2023,Burnley,0,11,2023-11-04,Crystal Palace,H,0,2,L,0,4,1,1,9,8,27,-19
+2023,Burnley,0,12,2023-11-11,Arsenal,A,1,3,L,0,4,1,1,10,9,30,-21
+2023,Burnley,0,13,2023-11-25,West Ham United,H,1,2,L,0,4,1,1,11,10,32,-22
+2023,Burnley,0,14,2023-12-02,Sheffield United,H,5,0,W,3,7,2,1,11,15,32,-17
+2023,Burnley,0,15,2023-12-05,Wolverhampton Wanderers,A,0,1,L,0,7,2,1,12,15,33,-18
+2023,Burnley,0,16,2023-12-09,Brighton & Hove Albion,A,1,1,D,1,8,2,2,12,16,34,-18
+2023,Burnley,0,17,2023-12-16,Everton,H,0,2,L,0,8,2,2,13,16,36,-20
+2023,Burnley,0,18,2023-12-23,Fulham,A,2,0,W,3,11,3,2,13,18,36,-18
+2023,Burnley,0,19,2023-12-26,Liverpool,H,0,2,L,0,11,3,2,14,18,38,-20
+2023,Burnley,0,20,2023-12-30,Aston Villa,A,2,3,L,0,11,3,2,15,20,41,-21
+2023,Burnley,0,21,2024-01-12,Luton Town,H,1,1,D,1,12,3,3,15,21,42,-21
+2023,Burnley,0,22,2024-01-31,Manchester City,A,1,3,L,0,12,3,3,16,22,45,-23
+2023,Burnley,0,23,2024-02-03,Fulham,H,2,2,D,1,13,3,4,16,24,47,-23
+2023,Burnley,0,24,2024-02-10,Liverpool,A,1,3,L,0,13,3,4,17,25,50,-25
+2023,Burnley,0,25,2024-02-17,Arsenal,H,0,5,L,0,13,3,4,18,25,55,-30
+2023,Burnley,0,26,2024-02-24,Crystal Palace,A,0,3,L,0,13,3,4,19,25,58,-33
+2023,Burnley,0,27,2024-03-03,AFC Bournemouth,H,0,2,L,0,13,3,4,20,25,60,-35
+2023,Burnley,0,28,2024-03-10,West Ham United,A,2,2,D,1,14,3,5,20,27,62,-35
+2023,Burnley,0,29,2024-03-16,Brentford,H,2,1,W,3,17,4,5,20,29,63,-34
+2023,Burnley,0,30,2024-03-30,Chelsea,A,2,2,D,1,18,4,6,20,31,65,-34
+2023,Burnley,0,31,2024-04-02,Wolverhampton Wanderers,H,1,1,D,1,19,4,7,20,32,66,-34
+2023,Burnley,0,32,2024-04-06,Everton,A,0,1,L,0,19,4,7,21,32,67,-35
+2023,Burnley,0,33,2024-04-13,Brighton & Hove Albion,H,1,1,D,1,20,4,8,21,33,68,-35
+2023,Burnley,0,34,2024-04-20,Sheffield United,A,4,1,W,3,23,5,8,21,37,69,-32
+2023,Burnley,0,35,2024-04-27,Manchester United,A,1,1,D,1,24,5,9,21,38,70,-32
+2023,Burnley,0,36,2024-05-04,Newcastle United,H,1,4,L,0,24,5,9,22,39,74,-35
+2023,Burnley,0,37,2024-05-11,Tottenham Hotspur,A,1,2,L,0,24,5,9,23,40,76,-36
+2023,Burnley,0,38,2024-05-19,Nottingham Forest,H,1,2,L,0,24,5,9,24,41,78,-37
+2023,Luton Town,0,1,2023-08-12,Brighton & Hove Albion,A,1,4,L,0,0,0,0,1,1,4,-3
+2023,Luton Town,0,2,2023-08-25,Chelsea,A,0,3,L,0,0,0,0,2,1,7,-6
+2023,Luton Town,0,3,2023-09-01,West Ham United,H,1,2,L,0,0,0,0,3,2,9,-7
+2023,Luton Town,0,4,2023-09-16,Fulham,A,0,1,L,0,0,0,0,4,2,10,-8
+2023,Luton Town,0,5,2023-09-23,Wolverhampton Wanderers,H,1,1,D,1,1,0,1,4,3,11,-8
+2023,Luton Town,0,6,2023-09-30,Everton,A,2,1,W,3,4,1,1,4,5,12,-7
+2023,Luton Town,0,7,2023-10-03,Burnley,H,1,2,L,0,4,1,1,5,6,14,-8
+2023,Luton Town,0,8,2023-10-07,Tottenham Hotspur,H,0,1,L,0,4,1,1,6,6,15,-9
+2023,Luton Town,0,9,2023-10-21,Nottingham Forest,A,2,2,D,1,5,1,2,6,8,17,-9
+2023,Luton Town,0,10,2023-10-29,Aston Villa,A,1,3,L,0,5,1,2,7,9,20,-11
+2023,Luton Town,0,11,2023-11-05,Liverpool,H,1,1,D,1,6,1,3,7,10,21,-11
+2023,Luton Town,0,12,2023-11-11,Manchester United,A,0,1,L,0,6,1,3,8,10,22,-12
+2023,Luton Town,0,13,2023-11-25,Crystal Palace,H,2,1,W,3,9,2,3,8,12,23,-11
+2023,Luton Town,0,14,2023-12-02,Brentford,A,1,3,L,0,9,2,3,9,13,26,-13
+2023,Luton Town,0,15,2023-12-05,Arsenal,H,3,4,L,0,9,2,3,10,16,30,-14
+2023,Luton Town,0,16,2023-12-10,Manchester City,H,1,2,L,0,9,2,3,11,17,32,-15
+2023,Luton Town,0,17,2023-12-23,Newcastle United,H,1,0,W,3,12,3,3,11,18,32,-14
+2023,Luton Town,0,18,2023-12-26,Sheffield United,A,3,2,W,3,15,4,3,11,21,34,-13
+2023,Luton Town,0,19,2023-12-30,Chelsea,H,2,3,L,0,15,4,3,12,23,37,-14
+2023,Luton Town,0,20,2024-01-12,Burnley,A,1,1,D,1,16,4,4,12,24,38,-14
+2023,Luton Town,0,21,2024-01-30,Brighton & Hove Albion,H,4,0,W,3,19,5,4,12,28,38,-10
+2023,Luton Town,0,22,2024-02-03,Newcastle United,A,4,4,D,1,20,5,5,12,32,42,-10
+2023,Luton Town,0,23,2024-02-10,Sheffield United,H,1,3,L,0,20,5,5,13,33,45,-12
+2023,Luton Town,0,24,2024-02-18,Manchester United,H,1,2,L,0,20,5,5,14,34,47,-13
+2023,Luton Town,0,25,2024-02-21,Liverpool,A,1,4,L,0,20,5,5,15,35,51,-16
+2023,Luton Town,0,26,2024-03-02,Aston Villa,H,2,3,L,0,20,5,5,16,37,54,-17
+2023,Luton Town,0,27,2024-03-09,Crystal Palace,A,1,1,D,1,21,5,6,16,38,55,-17
+2023,Luton Town,0,28,2024-03-13,AFC Bournemouth,A,3,4,L,0,21,5,6,17,41,59,-18
+2023,Luton Town,0,29,2024-03-16,Nottingham Forest,H,1,1,D,1,22,5,7,17,42,60,-18
+2023,Luton Town,0,30,2024-03-30,Tottenham Hotspur,A,1,2,L,0,22,5,7,18,43,62,-19
+2023,Luton Town,0,31,2024-04-03,Arsenal,A,0,2,L,0,22,5,7,19,43,64,-21
+2023,Luton Town,0,32,2024-04-06,AFC Bournemouth,H,2,1,W,3,25,6,7,19,45,65,-20
+2023,Luton Town,0,33,2024-04-13,Manchester City,A,1,5,L,0,25,6,7,20,46,70,-24
+2023,Luton Town,0,34,2024-04-20,Brentford,H,1,5,L,0,25,6,7,21,47,75,-28
+2023,Luton Town,0,35,2024-04-27,Wolverhampton Wanderers,A,1,2,L,0,25,6,7,22,48,77,-29
+2023,Luton Town,0,36,2024-05-03,Everton,H,1,1,D,1,26,6,8,22,49,78,-29
+2023,Luton Town,0,37,2024-05-11,West Ham United,A,1,3,L,0,26,6,8,23,50,81,-31
+2023,Luton Town,0,38,2024-05-19,Fulham,H,2,4,L,0,26,6,8,24,52,85,-33
+2023,Sheffield United,0,1,2023-08-12,Crystal Palace,H,0,1,L,0,0,0,0,1,0,1,-1
+2023,Sheffield United,0,2,2023-08-18,Nottingham Forest,A,1,2,L,0,0,0,0,2,1,3,-2
+2023,Sheffield United,0,3,2023-08-27,Manchester City,H,1,2,L,0,0,0,0,3,2,5,-3
+2023,Sheffield United,0,4,2023-09-02,Everton,H,2,2,D,1,1,0,1,3,4,7,-3
+2023,Sheffield United,0,5,2023-09-16,Tottenham Hotspur,A,1,2,L,0,1,0,1,4,5,9,-4
+2023,Sheffield United,0,6,2023-09-24,Newcastle United,H,0,8,L,0,1,0,1,5,5,17,-12
+2023,Sheffield United,0,7,2023-09-30,West Ham United,A,0,2,L,0,1,0,1,6,5,19,-14
+2023,Sheffield United,0,8,2023-10-07,Fulham,A,1,3,L,0,1,0,1,7,6,22,-16
+2023,Sheffield United,0,9,2023-10-21,Manchester United,H,1,2,L,0,1,0,1,8,7,24,-17
+2023,Sheffield United,0,10,2023-10-28,Arsenal,A,0,5,L,0,1,0,1,9,7,29,-22
+2023,Sheffield United,0,11,2023-11-04,Wolverhampton Wanderers,H,2,1,W,3,4,1,1,9,9,30,-21
+2023,Sheffield United,0,12,2023-11-12,Brighton & Hove Albion,A,1,1,D,1,5,1,2,9,10,31,-21
+2023,Sheffield United,0,13,2023-11-25,AFC Bournemouth,H,1,3,L,0,5,1,2,10,11,34,-23
+2023,Sheffield United,0,14,2023-12-02,Burnley,A,0,5,L,0,5,1,2,11,11,39,-28
+2023,Sheffield United,0,15,2023-12-06,Liverpool,H,0,2,L,0,5,1,2,12,11,41,-30
+2023,Sheffield United,0,16,2023-12-09,Brentford,H,1,0,W,3,8,2,2,12,12,41,-29
+2023,Sheffield United,0,17,2023-12-16,Chelsea,A,0,2,L,0,8,2,2,13,12,43,-31
+2023,Sheffield United,0,18,2023-12-22,Aston Villa,A,1,1,D,1,9,2,3,13,13,44,-31
+2023,Sheffield United,0,19,2023-12-26,Luton Town,H,2,3,L,0,9,2,3,14,15,47,-32
+2023,Sheffield United,0,20,2023-12-30,Manchester City,A,0,2,L,0,9,2,3,15,15,49,-34
+2023,Sheffield United,0,21,2024-01-21,West Ham United,H,2,2,D,1,10,2,4,15,17,51,-34
+2023,Sheffield United,0,22,2024-01-30,Crystal Palace,A,2,3,L,0,10,2,4,16,19,54,-35
+2023,Sheffield United,0,23,2024-02-03,Aston Villa,H,0,5,L,0,10,2,4,17,19,59,-40
+2023,Sheffield United,0,24,2024-02-10,Luton Town,A,3,1,W,3,13,3,4,17,22,60,-38
+2023,Sheffield United,0,25,2024-02-18,Brighton & Hove Albion,H,0,5,L,0,13,3,4,18,22,65,-43
+2023,Sheffield United,0,26,2024-02-25,Wolverhampton Wanderers,A,0,1,L,0,13,3,4,19,22,66,-44
+2023,Sheffield United,0,27,2024-03-04,Arsenal,H,0,6,L,0,13,3,4,20,22,72,-50
+2023,Sheffield United,0,28,2024-03-09,AFC Bournemouth,A,2,2,D,1,14,3,5,20,24,74,-50
+2023,Sheffield United,0,29,2024-03-30,Fulham,H,3,3,D,1,15,3,6,20,27,77,-50
+2023,Sheffield United,0,30,2024-04-04,Liverpool,A,1,3,L,0,15,3,6,21,28,80,-52
+2023,Sheffield United,0,31,2024-04-07,Chelsea,H,2,2,D,1,16,3,7,21,30,82,-52
+2023,Sheffield United,0,32,2024-04-13,Brentford,A,0,2,L,0,16,3,7,22,30,84,-54
+2023,Sheffield United,0,33,2024-04-20,Burnley,H,1,4,L,0,16,3,7,23,31,88,-57
+2023,Sheffield United,0,34,2024-04-24,Manchester United,A,2,4,L,0,16,3,7,24,33,92,-59
+2023,Sheffield United,0,35,2024-04-27,Newcastle United,A,1,5,L,0,16,3,7,25,34,97,-63
+2023,Sheffield United,0,36,2024-05-04,Nottingham Forest,H,1,3,L,0,16,3,7,26,35,100,-65
+2023,Sheffield United,0,37,2024-05-11,Everton,A,0,1,L,0,16,3,7,27,35,101,-66
+2023,Sheffield United,0,38,2024-05-19,Tottenham Hotspur,H,0,3,L,0,16,3,7,28,35,104,-69
+2024,Ipswich Town,0,1,2024-08-17,Liverpool,H,0,2,L,0,0,0,0,1,0,2,-2
+2024,Ipswich Town,0,2,2024-08-24,Manchester City,A,1,4,L,0,0,0,0,2,1,6,-5
+2024,Ipswich Town,0,3,2024-08-31,Fulham,H,1,1,D,1,1,0,1,2,2,7,-5
+2024,Ipswich Town,0,4,2024-09-14,Brighton & Hove Albion,A,0,0,D,1,2,0,2,2,2,7,-5
+2024,Ipswich Town,0,5,2024-09-21,Southampton,A,1,1,D,1,3,0,3,2,3,8,-5
+2024,Ipswich Town,0,6,2024-09-29,Aston Villa,H,2,2,D,1,4,0,4,2,5,10,-5
+2024,Ipswich Town,0,7,2024-10-05,West Ham United,A,1,4,L,0,4,0,4,3,6,14,-8
+2024,Ipswich Town,0,8,2024-10-19,Everton,H,0,2,L,0,4,0,4,4,6,16,-10
+2024,Ipswich Town,0,9,2024-10-26,Brentford,A,3,4,L,0,4,0,4,5,9,20,-11
+2024,Ipswich Town,0,10,2024-11-02,Leicester City,H,1,1,D,1,5,0,5,5,10,21,-11
+2024,Ipswich Town,0,11,2024-11-10,Tottenham Hotspur,A,2,1,W,3,8,1,5,5,12,22,-10
+2024,Ipswich Town,0,12,2024-11-24,Manchester United,H,1,1,D,1,9,1,6,5,13,23,-10
+2024,Ipswich Town,0,13,2024-11-30,Nottingham Forest,A,0,1,L,0,9,1,6,6,13,24,-11
+2024,Ipswich Town,0,14,2024-12-03,Crystal Palace,H,0,1,L,0,9,1,6,7,13,25,-12
+2024,Ipswich Town,0,15,2024-12-08,AFC Bournemouth,H,1,2,L,0,9,1,6,8,14,27,-13
+2024,Ipswich Town,0,16,2024-12-14,Wolverhampton Wanderers,A,2,1,W,3,12,2,6,8,16,28,-12
+2024,Ipswich Town,0,17,2024-12-21,Newcastle United,H,0,4,L,0,12,2,6,9,16,32,-16
+2024,Ipswich Town,0,18,2024-12-27,Arsenal,A,0,1,L,0,12,2,6,10,16,33,-17
+2024,Ipswich Town,0,19,2024-12-30,Chelsea,H,2,0,W,3,15,3,6,10,18,33,-15
+2024,Ipswich Town,0,20,2025-01-05,Fulham,A,2,2,D,1,16,3,7,10,20,35,-15
+2024,Ipswich Town,0,21,2025-01-16,Brighton & Hove Albion,H,0,2,L,0,16,3,7,11,20,37,-17
+2024,Ipswich Town,0,22,2025-01-19,Manchester City,H,0,6,L,0,16,3,7,12,20,43,-23
+2024,Ipswich Town,0,23,2025-01-25,Liverpool,A,1,4,L,0,16,3,7,13,21,47,-26
+2024,Ipswich Town,0,24,2025-02-01,Southampton,H,1,2,L,0,16,3,7,14,22,49,-27
+2024,Ipswich Town,0,25,2025-02-15,Aston Villa,A,1,1,D,1,17,3,8,14,23,50,-27
+2024,Ipswich Town,0,26,2025-02-22,Tottenham Hotspur,H,1,4,L,0,17,3,8,15,24,54,-30
+2024,Ipswich Town,0,27,2025-02-26,Manchester United,A,2,3,L,0,17,3,8,16,26,57,-31
+2024,Ipswich Town,0,28,2025-03-08,Crystal Palace,A,0,1,L,0,17,3,8,17,26,58,-32
+2024,Ipswich Town,0,29,2025-03-15,Nottingham Forest,H,2,4,L,0,17,3,8,18,28,62,-34
+2024,Ipswich Town,0,30,2025-04-02,AFC Bournemouth,A,2,1,W,3,20,4,8,18,30,63,-33
+2024,Ipswich Town,0,31,2025-04-05,Wolverhampton Wanderers,H,1,2,L,0,20,4,8,19,31,65,-34
+2024,Ipswich Town,0,32,2025-04-13,Chelsea,A,2,2,D,1,21,4,9,19,33,67,-34
+2024,Ipswich Town,0,33,2025-04-20,Arsenal,H,0,4,L,0,21,4,9,20,33,71,-38
+2024,Ipswich Town,0,34,2025-04-26,Newcastle United,A,0,3,L,0,21,4,9,21,33,74,-41
+2024,Ipswich Town,0,35,2025-05-03,Everton,A,2,2,D,1,22,4,10,21,35,76,-41
+2024,Ipswich Town,0,36,2025-05-10,Brentford,H,0,1,L,0,22,4,10,22,35,77,-42
+2024,Ipswich Town,0,37,2025-05-18,Leicester City,A,0,2,L,0,22,4,10,23,35,79,-44
+2024,Ipswich Town,0,38,2025-05-25,West Ham United,H,1,3,L,0,22,4,10,24,36,82,-46
+2024,Leicester City,0,1,2024-08-19,Tottenham Hotspur,H,1,1,D,1,1,0,1,0,1,1,0
+2024,Leicester City,0,2,2024-08-24,Fulham,A,1,2,L,0,1,0,1,1,2,3,-1
+2024,Leicester City,0,3,2024-08-31,Aston Villa,H,1,2,L,0,1,0,1,2,3,5,-2
+2024,Leicester City,0,4,2024-09-14,Crystal Palace,A,2,2,D,1,2,0,2,2,5,7,-2
+2024,Leicester City,0,5,2024-09-21,Everton,H,1,1,D,1,3,0,3,2,6,8,-2
+2024,Leicester City,0,6,2024-09-28,Arsenal,A,2,4,L,0,3,0,3,3,8,12,-4
+2024,Leicester City,0,7,2024-10-05,AFC Bournemouth,H,1,0,W,3,6,1,3,3,9,12,-3
+2024,Leicester City,0,8,2024-10-19,Southampton,A,3,2,W,3,9,2,3,3,12,14,-2
+2024,Leicester City,0,9,2024-10-25,Nottingham Forest,H,1,3,L,0,9,2,3,4,13,17,-4
+2024,Leicester City,0,10,2024-11-02,Ipswich Town,A,1,1,D,1,10,2,4,4,14,18,-4
+2024,Leicester City,0,11,2024-11-10,Manchester United,A,0,3,L,0,10,2,4,5,14,21,-7
+2024,Leicester City,0,12,2024-11-23,Chelsea,H,1,2,L,0,10,2,4,6,15,23,-8
+2024,Leicester City,0,13,2024-11-30,Brentford,A,1,4,L,0,10,2,4,7,16,27,-11
+2024,Leicester City,0,14,2024-12-03,West Ham United,H,3,1,W,3,13,3,4,7,19,28,-9
+2024,Leicester City,0,15,2024-12-08,Brighton & Hove Albion,H,2,2,D,1,14,3,5,7,21,30,-9
+2024,Leicester City,0,16,2024-12-14,Newcastle United,A,0,4,L,0,14,3,5,8,21,34,-13
+2024,Leicester City,0,17,2024-12-22,Wolverhampton Wanderers,H,0,3,L,0,14,3,5,9,21,37,-16
+2024,Leicester City,0,18,2024-12-26,Liverpool,A,1,3,L,0,14,3,5,10,22,40,-18
+2024,Leicester City,0,19,2024-12-29,Manchester City,H,0,2,L,0,14,3,5,11,22,42,-20
+2024,Leicester City,0,20,2025-01-04,Aston Villa,A,1,2,L,0,14,3,5,12,23,44,-21
+2024,Leicester City,0,21,2025-01-15,Crystal Palace,H,0,2,L,0,14,3,5,13,23,46,-23
+2024,Leicester City,0,22,2025-01-18,Fulham,H,0,2,L,0,14,3,5,14,23,48,-25
+2024,Leicester City,0,23,2025-01-26,Tottenham Hotspur,A,2,1,W,3,17,4,5,14,25,49,-24
+2024,Leicester City,0,24,2025-02-01,Everton,A,0,4,L,0,17,4,5,15,25,53,-28
+2024,Leicester City,0,25,2025-02-15,Arsenal,H,0,2,L,0,17,4,5,16,25,55,-30
+2024,Leicester City,0,26,2025-02-21,Brentford,H,0,4,L,0,17,4,5,17,25,59,-34
+2024,Leicester City,0,27,2025-02-27,West Ham United,A,0,2,L,0,17,4,5,18,25,61,-36
+2024,Leicester City,0,28,2025-03-09,Chelsea,A,0,1,L,0,17,4,5,19,25,62,-37
+2024,Leicester City,0,29,2025-03-16,Manchester United,H,0,3,L,0,17,4,5,20,25,65,-40
+2024,Leicester City,0,30,2025-04-02,Manchester City,A,0,2,L,0,17,4,5,21,25,67,-42
+2024,Leicester City,0,31,2025-04-07,Newcastle United,H,0,3,L,0,17,4,5,22,25,70,-45
+2024,Leicester City,0,32,2025-04-12,Brighton & Hove Albion,A,2,2,D,1,18,4,6,22,27,72,-45
+2024,Leicester City,0,33,2025-04-20,Liverpool,H,0,1,L,0,18,4,6,23,27,73,-46
+2024,Leicester City,0,34,2025-04-26,Wolverhampton Wanderers,A,0,3,L,0,18,4,6,24,27,76,-49
+2024,Leicester City,0,35,2025-05-03,Southampton,H,2,0,W,3,21,5,6,24,29,76,-47
+2024,Leicester City,0,36,2025-05-11,Nottingham Forest,A,2,2,D,1,22,5,7,24,31,78,-47
+2024,Leicester City,0,37,2025-05-18,Ipswich Town,H,2,0,W,3,25,6,7,24,33,78,-45
+2024,Leicester City,0,38,2025-05-25,AFC Bournemouth,A,0,2,L,0,25,6,7,25,33,80,-47
+2024,Southampton,0,1,2024-08-17,Newcastle United,A,0,1,L,0,0,0,0,1,0,1,-1
+2024,Southampton,0,2,2024-08-24,Nottingham Forest,H,0,1,L,0,0,0,0,2,0,2,-2
+2024,Southampton,0,3,2024-08-31,Brentford,A,1,3,L,0,0,0,0,3,1,5,-4
+2024,Southampton,0,4,2024-09-14,Manchester United,H,0,3,L,0,0,0,0,4,1,8,-7
+2024,Southampton,0,5,2024-09-21,Ipswich Town,H,1,1,D,1,1,0,1,4,2,9,-7
+2024,Southampton,0,6,2024-09-30,AFC Bournemouth,A,1,3,L,0,1,0,1,5,3,12,-9
+2024,Southampton,0,7,2024-10-05,Arsenal,A,1,3,L,0,1,0,1,6,4,15,-11
+2024,Southampton,0,8,2024-10-19,Leicester City,H,2,3,L,0,1,0,1,7,6,18,-12
+2024,Southampton,0,9,2024-10-26,Manchester City,A,0,1,L,0,1,0,1,8,6,19,-13
+2024,Southampton,0,10,2024-11-02,Everton,H,1,0,W,3,4,1,1,8,7,19,-12
+2024,Southampton,0,11,2024-11-09,Wolverhampton Wanderers,A,0,2,L,0,4,1,1,9,7,21,-14
+2024,Southampton,0,12,2024-11-24,Liverpool,H,2,3,L,0,4,1,1,10,9,24,-15
+2024,Southampton,0,13,2024-11-29,Brighton & Hove Albion,A,1,1,D,1,5,1,2,10,10,25,-15
+2024,Southampton,0,14,2024-12-04,Chelsea,H,1,5,L,0,5,1,2,11,11,30,-19
+2024,Southampton,0,15,2024-12-07,Aston Villa,A,0,1,L,0,5,1,2,12,11,31,-20
+2024,Southampton,0,16,2024-12-15,Tottenham Hotspur,H,0,5,L,0,5,1,2,13,11,36,-25
+2024,Southampton,0,17,2024-12-22,Fulham,A,0,0,D,1,6,1,3,13,11,36,-25
+2024,Southampton,0,18,2024-12-26,West Ham United,H,0,1,L,0,6,1,3,14,11,37,-26
+2024,Southampton,0,19,2024-12-29,Crystal Palace,A,1,2,L,0,6,1,3,15,12,39,-27
+2024,Southampton,0,20,2025-01-04,Brentford,H,0,5,L,0,6,1,3,16,12,44,-32
+2024,Southampton,0,21,2025-01-16,Manchester United,A,1,3,L,0,6,1,3,17,13,47,-34
+2024,Southampton,0,22,2025-01-19,Nottingham Forest,A,2,3,L,0,6,1,3,18,15,50,-35
+2024,Southampton,0,23,2025-01-25,Newcastle United,H,1,3,L,0,6,1,3,19,16,53,-37
+2024,Southampton,0,24,2025-02-01,Ipswich Town,A,2,1,W,3,9,2,3,19,18,54,-36
+2024,Southampton,0,25,2025-02-15,AFC Bournemouth,H,1,3,L,0,9,2,3,20,19,57,-38
+2024,Southampton,0,26,2025-02-22,Brighton & Hove Albion,H,0,4,L,0,9,2,3,21,19,61,-42
+2024,Southampton,0,27,2025-02-25,Chelsea,A,0,4,L,0,9,2,3,22,19,65,-46
+2024,Southampton,0,28,2025-03-08,Liverpool,A,1,3,L,0,9,2,3,23,20,68,-48
+2024,Southampton,0,29,2025-03-15,Wolverhampton Wanderers,H,1,2,L,0,9,2,3,24,21,70,-49
+2024,Southampton,0,30,2025-04-02,Crystal Palace,H,1,1,D,1,10,2,4,24,22,71,-49
+2024,Southampton,0,31,2025-04-06,Tottenham Hotspur,A,1,3,L,0,10,2,4,25,23,74,-51
+2024,Southampton,0,32,2025-04-12,Aston Villa,H,0,3,L,0,10,2,4,26,23,77,-54
+2024,Southampton,0,33,2025-04-19,West Ham United,A,1,1,D,1,11,2,5,26,24,78,-54
+2024,Southampton,0,34,2025-04-26,Fulham,H,1,2,L,0,11,2,5,27,25,80,-55
+2024,Southampton,0,35,2025-05-03,Leicester City,A,0,2,L,0,11,2,5,28,25,82,-57
+2024,Southampton,0,36,2025-05-10,Manchester City,H,0,0,D,1,12,2,6,28,25,82,-57
+2024,Southampton,0,37,2025-05-18,Everton,A,0,2,L,0,12,2,6,29,25,84,-59
+2024,Southampton,0,38,2025-05-25,Arsenal,H,1,2,L,0,12,2,6,30,26,86,-60
+2025,Burnley,0,1,2025-08-16,Tottenham Hotspur,A,0,3,L,0,0,0,0,1,0,3,-3
+2025,Burnley,0,2,2025-08-23,Sunderland,H,2,0,W,3,3,1,0,1,2,3,-1
+2025,Burnley,0,3,2025-08-30,Manchester United,A,2,3,L,0,3,1,0,2,4,6,-2
+2025,Burnley,0,4,2025-09-14,Liverpool,H,0,1,L,0,3,1,0,3,4,7,-3
+2025,Burnley,0,5,2025-09-20,Nottingham Forest,H,1,1,D,1,4,1,1,3,5,8,-3
+2025,Burnley,0,6,2025-09-27,Manchester City,A,1,5,L,0,4,1,1,4,6,13,-7
+2025,Burnley,0,7,2025-10-05,Aston Villa,A,1,2,L,0,4,1,1,5,7,15,-8
+2025,Burnley,0,8,2025-10-18,Leeds United,H,2,0,W,3,7,2,1,5,9,15,-6
+2025,Burnley,0,9,2025-10-26,Wolverhampton Wanderers,A,3,2,W,3,10,3,1,5,12,17,-5
+2025,Burnley,0,10,2025-11-01,Arsenal,H,0,2,L,0,10,3,1,6,12,19,-7
+2025,Burnley,0,11,2025-11-08,West Ham United,A,2,3,L,0,10,3,1,7,14,22,-8
+2025,Burnley,0,12,2025-11-22,Chelsea,H,0,2,L,0,10,3,1,8,14,24,-10
+2025,Burnley,0,13,2025-11-29,Brentford,A,1,3,L,0,10,3,1,9,15,27,-12
+2025,Burnley,0,14,2025-12-03,Crystal Palace,H,0,1,L,0,10,3,1,10,15,28,-13
+2025,Burnley,0,15,2025-12-06,Newcastle United,A,1,2,L,0,10,3,1,11,16,30,-14
+2025,Burnley,0,16,2025-12-13,Fulham,H,2,3,L,0,10,3,1,12,18,33,-15
+2025,Burnley,0,17,2025-12-20,AFC Bournemouth,A,1,1,D,1,11,3,2,12,19,34,-15
+2025,Burnley,0,18,2025-12-27,Everton,H,0,0,D,1,12,3,3,12,19,34,-15
+2025,Burnley,0,19,2025-12-30,Newcastle United,H,1,3,L,0,12,3,3,13,20,37,-17
+2025,Burnley,0,20,2026-01-03,Brighton & Hove Albion,A,0,2,L,0,12,3,3,14,20,39,-19
+2025,Burnley,0,21,2026-01-07,Manchester United,H,2,2,D,1,13,3,4,14,22,41,-19
+2025,Burnley,0,22,2026-01-17,Liverpool,A,1,1,D,1,14,3,5,14,23,42,-19
+2025,Burnley,0,23,2026-01-24,Tottenham Hotspur,H,2,2,D,1,15,3,6,14,25,44,-19
+2025,Burnley,0,24,2026-02-02,Sunderland,A,0,3,L,0,15,3,6,15,25,47,-22
+2025,Burnley,0,25,2026-02-07,West Ham United,H,0,2,L,0,15,3,6,16,25,49,-24
+2025,Burnley,0,26,2026-02-11,Crystal Palace,A,3,2,W,3,18,4,6,16,28,51,-23
+2025,Burnley,0,27,2026-02-21,Chelsea,A,1,1,D,1,19,4,7,16,29,52,-23
+2025,Burnley,0,28,2026-02-28,Brentford,H,3,4,L,0,19,4,7,17,32,56,-24
+2025,Burnley,0,29,2026-03-03,Everton,A,0,2,L,0,19,4,7,18,32,58,-26
+2025,Burnley,0,30,2026-03-14,AFC Bournemouth,H,0,0,D,1,20,4,8,18,32,58,-26
+2025,Burnley,0,31,2026-03-21,Fulham,A,1,3,L,0,20,4,8,19,33,61,-28
+2025,Burnley,0,32,2026-04-11,Brighton & Hove Albion,H,0,2,L,0,20,4,8,20,33,63,-30
+2025,Burnley,0,33,2026-04-19,Nottingham Forest,A,1,4,L,0,20,4,8,21,34,67,-33
+2025,Burnley,0,34,2026-04-22,Manchester City,H,0,1,L,0,20,4,8,22,34,68,-34
+2025,Burnley,0,35,2026-05-01,Leeds United,A,1,3,L,0,20,4,8,23,35,71,-36
+2025,Burnley,0,36,2026-05-10,Aston Villa,H,2,2,D,1,21,4,9,23,37,73,-36
+2025,Burnley,0,37,2026-05-18,Arsenal,A,0,1,L,0,21,4,9,24,37,74,-37
+2025,Burnley,0,38,2026-05-24,Wolverhampton Wanderers,H,1,1,D,1,22,4,10,24,38,75,-37
+2025,Leeds United,1,1,2025-08-18,Everton,H,1,0,W,3,3,1,0,0,1,0,1
+2025,Leeds United,1,2,2025-08-23,Arsenal,A,0,5,L,0,3,1,0,1,1,5,-4
+2025,Leeds United,1,3,2025-08-30,Newcastle United,H,0,0,D,1,4,1,1,1,1,5,-4
+2025,Leeds United,1,4,2025-09-13,Fulham,A,0,1,L,0,4,1,1,2,1,6,-5
+2025,Leeds United,1,5,2025-09-20,Wolverhampton Wanderers,A,3,1,W,3,7,2,1,2,4,7,-3
+2025,Leeds United,1,6,2025-09-27,AFC Bournemouth,H,2,2,D,1,8,2,2,2,6,9,-3
+2025,Leeds United,1,7,2025-10-04,Tottenham Hotspur,H,1,2,L,0,8,2,2,3,7,11,-4
+2025,Leeds United,1,8,2025-10-18,Burnley,A,0,2,L,0,8,2,2,4,7,13,-6
+2025,Leeds United,1,9,2025-10-24,West Ham United,H,2,1,W,3,11,3,2,4,9,14,-5
+2025,Leeds United,1,10,2025-11-01,Brighton & Hove Albion,A,0,3,L,0,11,3,2,5,9,17,-8
+2025,Leeds United,1,11,2025-11-09,Nottingham Forest,A,1,3,L,0,11,3,2,6,10,20,-10
+2025,Leeds United,1,12,2025-11-23,Aston Villa,H,1,2,L,0,11,3,2,7,11,22,-11
+2025,Leeds United,1,13,2025-11-29,Manchester City,A,2,3,L,0,11,3,2,8,13,25,-12
+2025,Leeds United,1,14,2025-12-03,Chelsea,H,3,1,W,3,14,4,2,8,16,26,-10
+2025,Leeds United,1,15,2025-12-06,Liverpool,H,3,3,D,1,15,4,3,8,19,29,-10
+2025,Leeds United,1,16,2025-12-14,Brentford,A,1,1,D,1,16,4,4,8,20,30,-10
+2025,Leeds United,1,17,2025-12-20,Crystal Palace,H,4,1,W,3,19,5,4,8,24,31,-7
+2025,Leeds United,1,18,2025-12-28,Sunderland,A,1,1,D,1,20,5,5,8,25,32,-7
+2025,Leeds United,1,19,2026-01-01,Liverpool,A,0,0,D,1,21,5,6,8,25,32,-7
+2025,Leeds United,1,20,2026-01-04,Manchester United,H,1,1,D,1,22,5,7,8,26,33,-7
+2025,Leeds United,1,21,2026-01-07,Newcastle United,A,3,4,L,0,22,5,7,9,29,37,-8
+2025,Leeds United,1,22,2026-01-17,Fulham,H,1,0,W,3,25,6,7,9,30,37,-7
+2025,Leeds United,1,23,2026-01-26,Everton,A,1,1,D,1,26,6,8,9,31,38,-7
+2025,Leeds United,1,24,2026-01-31,Arsenal,H,0,4,L,0,26,6,8,10,31,42,-11
+2025,Leeds United,1,25,2026-02-06,Nottingham Forest,H,3,1,W,3,29,7,8,10,34,43,-9
+2025,Leeds United,1,26,2026-02-10,Chelsea,A,2,2,D,1,30,7,9,10,36,45,-9
+2025,Leeds United,1,27,2026-02-21,Aston Villa,A,1,1,D,1,31,7,10,10,37,46,-9
+2025,Leeds United,1,28,2026-02-28,Manchester City,H,0,1,L,0,31,7,10,11,37,47,-10
+2025,Leeds United,1,29,2026-03-03,Sunderland,H,0,1,L,0,31,7,10,12,37,48,-11
+2025,Leeds United,1,30,2026-03-15,Crystal Palace,A,0,0,D,1,32,7,11,12,37,48,-11
+2025,Leeds United,1,31,2026-03-21,Brentford,H,0,0,D,1,33,7,12,12,37,48,-11
+2025,Leeds United,1,32,2026-04-13,Manchester United,A,2,1,W,3,36,8,12,12,39,49,-10
+2025,Leeds United,1,33,2026-04-18,Wolverhampton Wanderers,H,3,0,W,3,39,9,12,12,42,49,-7
+2025,Leeds United,1,34,2026-04-22,AFC Bournemouth,A,2,2,D,1,40,9,13,12,44,51,-7
+2025,Leeds United,1,35,2026-05-01,Burnley,H,3,1,W,3,43,10,13,12,47,52,-5
+2025,Leeds United,1,36,2026-05-11,Tottenham Hotspur,A,1,1,D,1,44,10,14,12,48,53,-5
+2025,Leeds United,1,37,2026-05-17,Brighton & Hove Albion,H,1,0,W,3,47,11,14,12,49,53,-4
+2025,Leeds United,1,38,2026-05-24,West Ham United,A,0,3,L,0,47,11,14,13,49,56,-7
+2025,Sunderland,1,1,2025-08-16,West Ham United,H,3,0,W,3,3,1,0,0,3,0,3
+2025,Sunderland,1,2,2025-08-23,Burnley,A,0,2,L,0,3,1,0,1,3,2,1
+2025,Sunderland,1,3,2025-08-30,Brentford,H,2,1,W,3,6,2,0,1,5,3,2
+2025,Sunderland,1,4,2025-09-13,Crystal Palace,A,0,0,D,1,7,2,1,1,5,3,2
+2025,Sunderland,1,5,2025-09-21,Aston Villa,H,1,1,D,1,8,2,2,1,6,4,2
+2025,Sunderland,1,6,2025-09-27,Nottingham Forest,A,1,0,W,3,11,3,2,1,7,4,3
+2025,Sunderland,1,7,2025-10-04,Manchester United,A,0,2,L,0,11,3,2,2,7,6,1
+2025,Sunderland,1,8,2025-10-18,Wolverhampton Wanderers,H,2,0,W,3,14,4,2,2,9,6,3
+2025,Sunderland,1,9,2025-10-25,Chelsea,A,2,1,W,3,17,5,2,2,11,7,4
+2025,Sunderland,1,10,2025-11-03,Everton,H,1,1,D,1,18,5,3,2,12,8,4
+2025,Sunderland,1,11,2025-11-08,Arsenal,H,2,2,D,1,19,5,4,2,14,10,4
+2025,Sunderland,1,12,2025-11-22,Fulham,A,0,1,L,0,19,5,4,3,14,11,3
+2025,Sunderland,1,13,2025-11-29,AFC Bournemouth,H,3,2,W,3,22,6,4,3,17,13,4
+2025,Sunderland,1,14,2025-12-03,Liverpool,A,1,1,D,1,23,6,5,3,18,14,4
+2025,Sunderland,1,15,2025-12-06,Manchester City,A,0,3,L,0,23,6,5,4,18,17,1
+2025,Sunderland,1,16,2025-12-14,Newcastle United,H,1,0,W,3,26,7,5,4,19,17,2
+2025,Sunderland,1,17,2025-12-20,Brighton & Hove Albion,A,0,0,D,1,27,7,6,4,19,17,2
+2025,Sunderland,1,18,2025-12-28,Leeds United,H,1,1,D,1,28,7,7,4,20,18,2
+2025,Sunderland,1,19,2026-01-01,Manchester City,H,0,0,D,1,29,7,8,4,20,18,2
+2025,Sunderland,1,20,2026-01-04,Tottenham Hotspur,A,1,1,D,1,30,7,9,4,21,19,2
+2025,Sunderland,1,21,2026-01-07,Brentford,A,0,3,L,0,30,7,9,5,21,22,-1
+2025,Sunderland,1,22,2026-01-17,Crystal Palace,H,2,1,W,3,33,8,9,5,23,23,0
+2025,Sunderland,1,23,2026-01-24,West Ham United,A,1,3,L,0,33,8,9,6,24,26,-2
+2025,Sunderland,1,24,2026-02-02,Burnley,H,3,0,W,3,36,9,9,6,27,26,1
+2025,Sunderland,1,25,2026-02-07,Arsenal,A,0,3,L,0,36,9,9,7,27,29,-2
+2025,Sunderland,1,26,2026-02-11,Liverpool,H,0,1,L,0,36,9,9,8,27,30,-3
+2025,Sunderland,1,27,2026-02-22,Fulham,H,1,3,L,0,36,9,9,9,28,33,-5
+2025,Sunderland,1,28,2026-02-28,AFC Bournemouth,A,1,1,D,1,37,9,10,9,29,34,-5
+2025,Sunderland,1,29,2026-03-03,Leeds United,A,1,0,W,3,40,10,10,9,30,34,-4
+2025,Sunderland,1,30,2026-03-14,Brighton & Hove Albion,H,0,1,L,0,40,10,10,10,30,35,-5
+2025,Sunderland,1,31,2026-03-22,Newcastle United,A,2,1,W,3,43,11,10,10,32,36,-4
+2025,Sunderland,1,32,2026-04-12,Tottenham Hotspur,H,1,0,W,3,46,12,10,10,33,36,-3
+2025,Sunderland,1,33,2026-04-19,Aston Villa,A,3,4,L,0,46,12,10,11,36,40,-4
+2025,Sunderland,1,34,2026-04-24,Nottingham Forest,H,0,5,L,0,46,12,10,12,36,45,-9
+2025,Sunderland,1,35,2026-05-02,Wolverhampton Wanderers,A,1,1,D,1,47,12,11,12,37,46,-9
+2025,Sunderland,1,36,2026-05-09,Manchester United,H,0,0,D,1,48,12,12,12,37,46,-9
+2025,Sunderland,1,37,2026-05-17,Everton,A,3,1,W,3,51,13,12,12,40,47,-7
+2025,Sunderland,1,38,2026-05-24,Chelsea,H,2,1,W,3,54,14,12,12,42,48,-6
