@@ -45,3 +45,17 @@ The opening 19 games are not necessarily the first 19 matchweeks because rearran
 - Official Premier League references: [2025/26 clubs](https://www.premierleague.com/en/news/4322828/202526-season-begins-as-change-to-new-campaign-is-formalised), [2026/27 clubs](https://www.premierleague.com/en/news/4673099/the-202627-premier-league-season-officially-starts), [Sunderland's 2025/26 season](https://www.premierleague.com/en/news/4670840/how-sunderland-had-one-of-the-best-promoted-campaigns-ever), and [promoted club outcomes](https://www.premierleague.com/en/news/4406279/premier-league-season-review-what-we-have-learned-so-far-after-matchweek-3-in-2025-26). These serve as checks on the historical examples, rather than inputs to the calculations.
 
 Prepared with AI-assisted coding and independently checked against the open data. The results are descriptive and can be reproduced using the files above.
+
+## Explore a full season, match by match
+
+The halfway tally is useful, but a club can reach it in very different ways. The [offline season explorer](examples/season-explorer.html) lets you compare any three of the 30 promoted club-seasons from the report. Download the HTML file and open it in a browser (GitHub displays the file source). No login, web server or internet connection is needed.
+
+Choose the teams and move the match slider to compare points, wins, draws, losses, goal difference and the last opponent at the same stage of a season. Switch the chart between cumulative points and goal difference. The default compares the three clubs in the sample that all had 18 points after 19 matches; the match paths show how they reached 44, 35 and 28 points respectively.
+
+To rebuild the explorer from the same checked data:
+
+```bash
+python season_explorer.py
+```
+
+This creates `output/season-explorer.html` and a [match-by-match CSV](examples/match_paths.csv) with 1,140 team-match rows. The CSV can also be used for further analysis in Python, SQL or Power BI. It records actual match order, opponent, home/away, goals, result and cumulative match-earned points. Final survival status is retrospective, not information known at the selected match. The original report and its calculations are unchanged.

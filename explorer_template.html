@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Premier League | Promoted club season explorer</title>
+<style>
+:root{--ink:#172f37;--muted:#566a70;--teal:#147d75;--rust:#b64f34;--bg:#f4f6f3;--paper:#fff;--line:#dce5e0}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{width:min(1120px,100%);margin:auto;padding:34px 24px 40px}header{border-top:5px solid var(--teal);padding:20px 0 18px}
+.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-weight:700;font-size:12px;color:var(--teal);margin:0}
+h1{font-size:clamp(26px,4.4vw,44px);line-height:1.12;letter-spacing:-.035em;margin:9px 0 10px}h2{font-size:21px;margin:0 0 12px}
+p{margin:0;color:var(--muted)}.panel{background:var(--paper);border:1px solid var(--line);padding:20px;margin-top:14px;border-radius:8px}
+.controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding-bottom:15px}
+label{font-size:12px;text-transform:uppercase;letter-spacing:.055em;font-weight:750;color:var(--muted);display:block}
+select{width:100%;font:inherit;padding:10px;border:1px solid #9aada9;border-radius:5px;background:#fff;color:var(--ink);margin-top:4px}
+select:focus,input:focus,button:focus{outline:3px solid #72b6ae;outline-offset:2px}button{background:white;border:1px solid #9aada9;border-radius:5px;padding:8px 12px;color:var(--ink);font:inherit;font-weight:650;cursor:pointer}
+button:hover{background:#eaf3f0}.actions{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.metric{display:flex;align-items:center;gap:8px}.metric select{width:auto;margin:0}.checkpoint{display:flex;align-items:center;gap:12px;margin:15px 0 7px}
+.checkpoint label{min-width:100px}.checkpoint input{width:100%;accent-color:var(--teal)}output{min-width:76px;font-weight:750;text-align:right}
+.chart-wrap{margin:4px 0 8px;width:100%;overflow-x:auto}svg{display:block;width:100%;height:auto;min-width:0}
+.legend{display:flex;gap:15px;flex-wrap:wrap;font-size:12px;margin:7px 0 4px}.legend i{display:inline-block;width:14px;height:4px;border-radius:1px;margin-right:5px;vertical-align:middle}
+.note{font-size:12px;margin-top:6px}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);background:#f0f4f0;white-space:nowrap}
+th,td{padding:11px 9px;border-bottom:1px solid var(--line);vertical-align:middle}td small{display:block;color:var(--muted);font-size:11px}
+td strong{font-size:17px}.badge{font-size:11px;font-weight:700;white-space:nowrap;border-radius:4px;padding:2px 6px;background:#eaf2ef;color:#0b675e}.badge.down{background:#f9ede8;color:#9f412f}
+footer{margin-top:18px;font-size:12px;color:var(--muted)}a{color:#0e6e65}#status{font-size:12px;color:var(--muted);margin-top:9px}
+@media(max-width:650px){main{padding:16px 12px 24px}.controls{grid-template-columns:1fr}.panel{padding:13px}.checkpoint label{min-width:70px}.chart-wrap svg{min-width:0}.actions{align-items:flex-start}h2{font-size:18px}.checkpoint{gap:8px}.checkpoint label{min-width:auto;font-size:10px}.checkpoint input{min-width:0}output{font-size:13px;min-width:64px;white-space:nowrap}table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}table tbody tr{display:grid;grid-template-columns:1fr 1fr;gap:0;border-bottom:1px solid var(--line);padding:8px 0}table tbody td{border:0;padding:5px;font-size:13px}table tbody td::before{content:attr(data-label);display:block;font-size:10px;font-weight:750;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}table tbody td:first-child{grid-column:1/-1;font-weight:750}table tbody td:nth-child(6){grid-column:1/-1}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <p class="eyebrow">Premier League / historical results</p>
+  <h1>How did promoted clubs' seasons unfold?</h1>
+  <p>Explore 30 club-seasons, 2016/17–2025/26. Compare up to three promoted clubs across their 38 league matches.</p>
+</header>
+<section class="panel" aria-label="Compare club seasons">
+<h2>Choose club-seasons</h2>
+<div class="controls" id="controls">
+<label>Club / season 1<select id="club0" aria-label="Club season 1"></select></label>
+<label>Club / season 2<select id="club1" aria-label="Club season 2"></select></label>
+<label>Club / season 3<select id="club2" aria-label="Club season 3"></select></label>
+</div>
+<div class="actions">
+  <button id="reset" type="button">18 points at halfway example</button>
+  <div class="metric"><label for="metric">Chart</label><select id="metric"><option value="points">Cumulative points</option><option value="goal_difference">Goal difference</option></select></div>
+</div>
+<p id="status" role="status"></p>
+</section>
+<section class="panel" aria-label="Season paths">
+  <div class="checkpoint"><label for="game">Checkpoint</label><input type="range" id="game" min="1" max="38" value="19" step="1"><output for="game" id="game-label">Match 19</output></div>
+  <div class="chart-wrap"><svg id="chart" role="img" aria-labelledby="chart-title chart-desc" viewBox="0 0 880 330"></svg></div>
+  <div class="legend" id="legend"></div>
+  <p class="note">Each line is a historical match-by-match path. Drag the checkpoint to compare records at the same number of games played.</p>
+</section>
+<section class="panel" aria-label="Checkpoint comparison">
+  <h2 id="table-title">After 19 matches</h2>
+  <div class="table-wrap"><table><thead><tr><th>Club & season</th><th>Points</th><th>W–D–L</th><th>GF–GA</th><th>GD</th><th>Match at checkpoint</th><th>Final outcome</th></tr></thead><tbody id="record"></tbody></table></div>
+  <p class="note">Final outcome is shown for context; it was not known at the earlier checkpoint.</p>
+</section>
+<footer>Data: <a href="https://github.com/openfootball/football.json">OpenFootball (CC0)</a> · <a href="https://github.com/haroonsidheekhi/promoted-club-survival">Project and pinned data</a>. Match-earned points do not reflect disciplinary deductions. Matches are ordered by actual date, not official matchweek. This is a historical comparison, not a relegation prediction.</footer>
+</main>
+<script id="path-data" type="application/json">__PATH_DATA__</script>
+<script>
+'use strict';
+const paths=JSON.parse(document.getElementById('path-data').textContent);
+const selectors=[0,1,2].map(i=>document.getElementById('club'+i));
+const defaults=['Newcastle United|2017','Aston Villa|2019','Middlesbrough|2016'];
+const colors=['#25678b','#108879','#b64f34'];
+const key=p=>p.club+'|'+p.season;
+const map=new Map(paths.map(p=>[key(p),p]));
+const svg=document.getElementById('chart'),game=document.getElementById('game'),metric=document.getElementById('metric');
+const ns='http://www.w3.org/2000/svg';
+function S(tag,attrs={},text=''){
+  const e=document.createElementNS(ns,tag);
+  for(const [k,v] of Object.entries(attrs)) e.setAttribute(k,String(v));
+  if(text)e.textContent=text;
+  return e;
+}
+function addSvg(tag,attrs,text){svg.appendChild(S(tag,attrs,text))}
+const labels=['Club & season','Points','W–D–L','GF–GA','GD','Match at checkpoint','Final outcome'];
+function tc(row, value){const td=document.createElement('td');td.textContent=value;td.dataset.label=labels[row.children.length];row.appendChild(td);return td;}
+function setDefaults(){selectors.forEach((s,i)=>s.value=defaults[i]);game.value=19;metric.value='points';render();}
+for(const sel of selectors){
+  sel.add(new Option('No club selected',''));
+  for(const p of paths)sel.add(new Option(p.label,key(p)));
+  sel.addEventListener('change',render);
+}
+game.addEventListener('input',render); metric.addEventListener('change',render);window.addEventListener('resize',render);
+document.getElementById('reset').addEventListener('click',setDefaults);
+function render(){
+  const seen=new Set(), selected=[];
+  selectors.forEach((s,i)=>{if(s.value && !seen.has(s.value)){seen.add(s.value);selected.push({p:map.get(s.value),c:colors[i]})}});
+  const duplicate=selectors.filter(s=>s.value).length-selected.length;
+  document.getElementById('status').textContent=duplicate?'Duplicate club-seasons are shown only once.':selected.length===0?'Choose at least one club-season.':selected.length+' club-season'+(selected.length>1?'s':'')+' selected';
+  const n=Number(game.value), field=metric.value, fieldName=field==='points'?'Cumulative points':'Cumulative goal difference';
+  document.getElementById('game-label').textContent='Match '+n;
+  document.getElementById('table-title').textContent='After '+n+' match'+(n===1?'':'es');
+  svg.replaceChildren();document.getElementById('legend').replaceChildren();const body=document.getElementById('record');body.replaceChildren();
+  addSvg('title',{id:'chart-title'},fieldName+' by matches played');
+  addSvg('desc',{id:'chart-desc'},selected.map(({p})=>p.label+': '+p.matches[n-1][field]+' at match '+n).join('; ')||'No clubs selected.');
+  if(!selected.length){const emptyWidth=window.innerWidth<=650?480:880;svg.setAttribute('viewBox','0 0 '+emptyWidth+' 330');addSvg('text',{x:emptyWidth/2,y:160,'text-anchor':'middle',fill:'#566a70'},'Select a club-season above');return}
+  const vals=[0,...selected.flatMap(({p})=>p.matches.map(r=>r[field]))];
+  const step=10, min=Math.min(0,Math.floor(Math.min(...vals)/step)*step), max=Math.max(10,Math.ceil(Math.max(...vals)/step)*step);
+  const compact=window.innerWidth<=650, width=compact?480:880, left=compact?46:58,right=width-27,font=compact?14:12;
+  svg.setAttribute('viewBox','0 0 '+width+' 330');
+  const x=m=>left+m/38*(right-left),y=v=>25+(max-v)/(max-min)*255;
+  for(let v=min;v<=max;v+=step){
+    addSvg('line',{x1:left,x2:right,y1:y(v),y2:y(v),stroke:v===0?'#8b9a9b':'#dce5e0','stroke-width':v===0?1.3:1});
+    addSvg('text',{x:left-10,y:y(v)+4,'text-anchor':'end',fill:'#566a70','font-size':font},String(v));
+  }
+  for(const m of compact?[0,10,19,30,38]:[0,5,10,15,19,25,30,35,38]){
+    addSvg('text',{x:x(m),y:300,'text-anchor':'middle',fill:'#566a70','font-size':font},String(m));
+  }
+  addSvg('line',{x1:x(n),x2:x(n),y1:18,y2:280,stroke:'#81928c','stroke-width':1.4,'stroke-dasharray':'4 3'});
+  addSvg('text',{x:width/2,y:323,'text-anchor':'middle',fill:'#566a70','font-size':font},'League matches played');
+  addSvg('text',{x:left,y:14,fill:'#566a70','font-size':font},fieldName);
+  for(const {p,c} of selected){
+    const points=[0,...p.matches.map(r=>r[field])];
+    let d='M'+x(0)+' '+y(points[0]);
+    for(let i=1;i<points.length;i++) d+=' H'+x(i)+' V'+y(points[i]);
+    addSvg('path',{d,fill:'none',stroke:c,'stroke-width':2.6,'stroke-linecap':'round','stroke-linejoin':'round'});
+    const r=p.matches[n-1],dot=S('circle',{cx:x(n),cy:y(r[field]),r:5.2,fill:c,stroke:'#fff','stroke-width':1.5});dot.appendChild(S('title',{},p.label+': '+r[field]+' at match '+n));svg.appendChild(dot);
+    const item=document.createElement('span'),swatch=document.createElement('i');swatch.style.background=c;item.append(swatch,document.createTextNode(p.label));document.getElementById('legend').appendChild(item);
+    const row=document.createElement('tr');
+    const club=tc(row,p.club),year=document.createElement('small');year.textContent=p.label.split(' · ')[1];club.appendChild(year);
+    const pointsCell=tc(row,''),num=document.createElement('strong');num.textContent=r.points;pointsCell.appendChild(num);
+    tc(row,r.wins+'–'+r.draws+'–'+r.losses);tc(row,r.goals_for_total+'–'+r.goals_against_total);tc(row,(r.goal_difference>0?'+':'')+r.goal_difference);
+    const matchCell=tc(row,r.opponent+' ('+r.venue+')');const matchInfo=document.createElement('small');matchInfo.textContent=r.result+' '+r.goals_for+'–'+r.goals_against+' · '+r.date;matchCell.appendChild(matchInfo);
+    const outcomeCell=tc(row,''),badge=document.createElement('span');badge.className='badge'+(p.stayed?'':' down');badge.textContent=p.stayed?'Stayed up':'Relegated';outcomeCell.appendChild(badge);body.appendChild(row);
+  }
+}
+setDefaults();
+</script>
+</body>
+</html>
