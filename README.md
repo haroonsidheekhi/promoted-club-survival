@@ -48,7 +48,7 @@ Prepared with AI-assisted coding and independently checked against the open data
 
 ## Explore a full season, match by match
 
-The halfway tally is useful, but a club can reach it in very different ways. The [offline season explorer](examples/season-explorer.html) lets you compare any three of the 30 promoted club-seasons from the report. Download the HTML file and open it in a browser (GitHub displays the file source). No login, web server or internet connection is needed.
+The halfway tally is useful, but a club can reach it in very different ways. The season explorer lets you compare any three of the 30 promoted club-seasons from the report. [Open the interactive dashboard](https://haroonsidheekhi.github.io/promoted-club-survival/) in your browser, with no sign-in or download. You can also [download the offline HTML version](examples/season-explorer.html) and open it locally; it needs no internet connection.
 
 Choose the teams and move the match slider to compare points, wins, draws, losses, goal difference and the last opponent at the same stage of a season. Switch the chart between cumulative points and goal difference. The default compares the three clubs in the sample that all had 18 points after 19 matches; the match paths show how they reached 44, 35 and 28 points respectively.
 
@@ -58,4 +58,4 @@ To rebuild the explorer from the same checked data:
 python season_explorer.py
 ```
 
-This creates `output/season-explorer.html` and a [match-by-match CSV](examples/match_paths.csv) with 1,140 team-match rows. The CSV can also be used for further analysis in Python, SQL or Power BI. It records actual match order, opponent, home/away, goals, result and cumulative match-earned points. Final survival status is retrospective, not information known at the selected match. The original report and its calculations are unchanged.
+This creates `output/season-explorer.html`. The hosted page (`docs/index.html`) and offline example use the same HTML; when refreshing them, copy the generated HTML to both locations and run the tests. The script also writes a [match-by-match CSV](examples/match_paths.csv) with 1,140 team-match rows. The CSV can also be used for further analysis in Python, SQL or Power BI. It records actual match order, opponent, home/away, goals, result and cumulative match-earned points. Final survival status is retrospective, not information known at the selected match. The original report and its calculations are unchanged.
