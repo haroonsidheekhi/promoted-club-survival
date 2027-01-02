@@ -59,6 +59,10 @@ class SeasonExplorerTests(unittest.TestCase):
                  for p in self.paths if p["matches"][18]["points"] == 18}
         self.assertEqual(cases,{("Newcastle United",2017):(1,44),("Aston Villa",2019):(1,35),("Middlesbrough",2016):(0,28)})
 
+    def test_hosted_page_matches_offline_example(self):
+        self.assertEqual((ROOT / "docs" / "index.html").read_bytes(),
+                         (ROOT / "examples" / "season-explorer.html").read_bytes())
+
     def test_offline_exports_match_examples(self):
         with tempfile.TemporaryDirectory() as d:
             out=Path(d); export(self.paths,out)
